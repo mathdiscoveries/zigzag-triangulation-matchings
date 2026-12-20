@@ -3,7 +3,7 @@
   "discipline": "pure-math",
   "target": "ZigzagTriangulationMatchings",
   "spec_module": "Challenge",
-  "sources_sha256": "31606d73cd96b13e7779e468bf5a8d3fa12c07a492ea629b490ccf3a994321b2",
+  "sources_sha256": "b4f4e571a1ad9102724f5dcbb570b1e7903bbf7dd96a1c35b17264f4445dfa4f",
   "verdict": "PASS",
   "blocking_reds": 0,
   "external_hypotheses": [],
@@ -74,5 +74,6 @@
       "Literature and novelty statements in the ledger were not audited.",
       "No human mathematician has yet refereed the proof."
     ]
-  }
+  },
+  "shipped_source_files": 8
 }

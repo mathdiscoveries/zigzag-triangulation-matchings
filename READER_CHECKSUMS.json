@@ -12,11 +12,88 @@
     },
     {
       "path": "README.md",
-      "source_sha256": "b5ed6ce99e9e16de999b82cda8ee9592daa1ec0c0b350e6b6d1200124755b2ed",
+      "source_sha256": "a4a64b3ac17dd52a242936419878c1515d1ec71ef7fe63d931f527e840b25145",
       "source_lines": 32,
-      "reader_sha256": "fcf88f28654dd59e0fc663ba055afb1b2b79aa2fe286ea509bbdf3f9930b62ac",
+      "reader_sha256": "f5c7512a03619118a53b07713e01f61c2247e1d7af632719db9c430b51ff9857",
       "reader_lines": 34,
       "summary": "reader checksum note added"
+    },
+    {
+      "path": "ZigzagTriangulationMatchings/Sanity.lean",
+      "source_sha256": "1161b21aee40ae7ca49933676cfe1d7c2e9d4bc6024fa7cd2fa1ef1a72017278",
+      "source_lines": 195,
+      "reader_sha256": "1161b21aee40ae7ca49933676cfe1d7c2e9d4bc6024fa7cd2fa1ef1a72017278",
+      "reader_lines": 195,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "213a9c691524d682ceb8159cbb0340f031d9e89751cc6b1f9681ca3d050e3d53",
+      "dossier_code_sha256": "aa08e6d27a5bdb6d21488a62a2f4b6ea8eef602078b7d7df7c5e729bdc4b16d3",
+      "dossier_doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          30,
+          false,
+          "mod_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          94,
+          false,
+          "decl_doc"
+        ],
+        [
+          97,
+          false,
+          "decl_doc"
+        ],
+        [
+          100,
+          false,
+          "decl_doc"
+        ],
+        [
+          111,
+          false,
+          "decl_doc"
+        ]
+      ]
     },
     {
       "path": "ZigzagTriangulationMatchings/fidelity-packet-record.json",
@@ -30,23 +107,23 @@
       "path": "ZigzagTriangulationMatchings/fidelity.json",
       "source_sha256": "7d16b092bbe395c5822989b0129b284324275fb708aadd5f5c91011e8a1cd2a1",
       "source_lines": 119,
-      "reader_sha256": "1403e8b9953a144635561761f9b478c8da515485f213ce16de60ca65ce08e810",
-      "reader_lines": 78,
-      "summary": "standalone reader metadata export; reader prose normalized"
+      "reader_sha256": "54b91743862f50cffa432aa4a4e9357607ce32bed3b70037a8382c9fa35410de",
+      "reader_lines": 79,
+      "summary": "standalone reader metadata export; shipped source digests recomputed; reader prose normalized"
     },
     {
       "path": "ZigzagTriangulationMatchings/receipt.json",
-      "source_sha256": "c9f5cf624a5040fef18ecdd84673035eaac87617a721a173d6324c9b4efe9003",
-      "source_lines": 1057,
-      "reader_sha256": "b811e896f56e8957d4f7734c4954b2d7437e0bbd05b3063ec16d26182a5edad6",
+      "source_sha256": "ab96efdf5857d8c2965461d18f7c62d1ef9828ba7735d9a592ec692fb03aa88b",
+      "source_lines": 1067,
+      "reader_sha256": "08c1e0381174ab6293a585a1f9c125ae89e7dce33f9cc47691cc9217b23209e5",
       "reader_lines": 936,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "c9249926781ae1b22989c52b8e11fd24253b07312875d366a8336d14deec5031",
+      "source_sha256": "c8945443dc905ccc4b1be46be35048c8afe2fbe8911bfed83e45c92f54ea0d86",
       "source_lines": 111,
-      "reader_sha256": "848632b338508d618bf77d5f9261dc29ea107d3d5cbe6dc322c9824d512cac6f",
+      "reader_sha256": "bee991a0e0d48f7f6675f0445d7a31554420370bc0cf25e0f7a87c5185b29e5f",
       "reader_lines": 109,
       "summary": "standalone reader metadata export"
     },

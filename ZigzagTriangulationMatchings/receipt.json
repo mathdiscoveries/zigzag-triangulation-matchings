@@ -25,14 +25,14 @@
   "spec_file": "Challenge.lean",
   "sanity_file": "ZigzagTriangulationMatchings/Sanity.lean",
   "source_files": 8,
-  "sources_sha256": "31606d73cd96b13e7779e468bf5a8d3fa12c07a492ea629b490ccf3a994321b2",
+  "sources_sha256": "b4f4e571a1ad9102724f5dcbb570b1e7903bbf7dd96a1c35b17264f4445dfa4f",
   "per_file_sha256": {
     "ZigzagTriangulationMatchings.lean": "6f18092738f451020b3f5fda7c013a25f32f317cc619c321c367bd7efa1fa946",
     "ZigzagTriangulationMatchings/Defs.lean": "cdc458f4bb496c7de5df160481709d153761404071446174a1c70d4836bb889d",
     "ZigzagTriangulationMatchings/Main.lean": "18171ab53da5a3d59aa2e042731a0151954a15e78d87392e421f2d351a332597",
     "ZigzagTriangulationMatchings/Matching.lean": "6a140fd719dbed726c3e2873ac8036f3f507c9d12fa23288a00326b277794cff",
     "ZigzagTriangulationMatchings/Polygon.lean": "657b341649a6f3e654d27356155b341c0d7d124dda365700f161f8c62ffe93f2",
-    "ZigzagTriangulationMatchings/Sanity.lean": "213a9c691524d682ceb8159cbb0340f031d9e89751cc6b1f9681ca3d050e3d53",
+    "ZigzagTriangulationMatchings/Sanity.lean": "1161b21aee40ae7ca49933676cfe1d7c2e9d4bc6024fa7cd2fa1ef1a72017278",
     "ZigzagTriangulationMatchings/Verify.lean": "39a386564aca51bbd26c8ef43ccc30b426f6559e395996d95f0e128e01c011fb",
     "ZigzagTriangulationMatchings/Zigzag.lean": "7ebcf310f62326dcb4152c3a6d0f01b63bf18f85d745fbbed30f03c60b1dfa14"
   },

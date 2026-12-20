@@ -18,8 +18,10 @@ import Mathlib.Tactic.FinCases
 # Specification Sanity & Hypothesis-Satisfiability Witnesses (`ZigzagTriangulationMatchings`)
 
 Provides:
-1. Five exact binder-ordered hypothesis-satisfiability witnesses (`*_nonvacuous`), one for each
-   of the 5 compared theorems in `Challenge.lean` / `comparator.json`.
+1. Four binder-ordered hypothesis-satisfiability witnesses (`*_nonvacuous`) for the 4
+   hypothesis-bearing compared theorems in `Challenge.lean` / `comparator.json`, plus one input
+   witness (`zigzag_matchingCount_recurrence_nonvacuous`, supplying two natural-number inputs) for
+   the hypothesis-free recurrence `zigzag_matchingCount_recurrence`.
 2. Ten affirmative and negative calibration tests (2 per definition) covering all 5
    specification definitions: `IsBoundaryEdge`, `IsNonCrossing`, `IsPolygonTriangulation`,
    `zigzagGraph`, and `matchingCount`.
@@ -31,7 +33,7 @@ open scoped Classical
 
 namespace ZigzagTriangulationMatchings.Sanity
 
-/-! ## 1. Hypothesis-Satisfiability Witnesses (5 of 5 Compared Theorems) -/
+/-! ## 1. Hypothesis-Satisfiability Witnesses (4 Hypothesis-Bearing Theorems) and 1 Input Witness (Recurrence) -/
 
 theorem zigzag_is_triangulation_nonvacuous :
     ∃ (n : ℕ) (_ : 3 ≤ n), True :=

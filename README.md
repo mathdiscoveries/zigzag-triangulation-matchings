@@ -17,7 +17,7 @@ Pure-kernel Lean 4 (`v4.35.0`) + Mathlib (`v4.35.0`) formalization of sharp per-
 - `ZigzagTriangulationMatchings/Zigzag.lean`: Explicit cyclic realization of `Z_n`, computable matching sequence `zigM`, polynomial comparison `zigD ≥ 0` and strict positivity, and internal vertex deletion `(6)`.
 - `ZigzagTriangulationMatchings/Polygon.lean`: Cyclic rotations/reflections, non-crossing completion, chord splitting, ear extraction, base orders `n = 3, 4, 5`, Case A cut-vertex split, and ear-gluing isomorphisms.
 - `ZigzagTriangulationMatchings/Main.lean`: Combined strong induction (`zigzag_bound_and_eq_aux`) proving the per-size upper bound (`zigzag_matchingCount_bound`) and forward uniqueness implication (`zigzag_matchingCount_eq_iff`, whose reverse direction uses isomorphism invariance `matchingCount_congr` from `Matching.lean`), and assembling all 5 compared theorems by re-exporting attainment (`zigzag_is_triangulation`), the four-term recurrence (`zigzag_matchingCount_recurrence`), and internal vertex deletion (`zigzag_delete_internal_lt`) from `Zigzag.lean` (`0 sorry`, `0 native_decide`, standard axioms `{propext, Classical.choice, Quot.sound}`).
-- `ZigzagTriangulationMatchings/Sanity.lean`: Five hypothesis-satisfiability witnesses and 10 calibration tests across all 5 definitions.
+- `ZigzagTriangulationMatchings/Sanity.lean`: Four hypothesis-satisfiability witnesses (for the four hypothesis-bearing compared theorems), one input witness for the hypothesis-free recurrence `zigzag_matchingCount_recurrence`, and 10 calibration tests across all 5 definitions.
 - `ZigzagTriangulationMatchings/Verify.lean`: Standalone `#print axioms` audit (42 declarations).
 
 ## Prior Work

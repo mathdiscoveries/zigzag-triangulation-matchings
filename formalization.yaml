@@ -1,0 +1,109 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Sharp bounds for matchings of each size in polygon triangulations"
+  description: "Standalone pure-kernel Lean 4.35 + Mathlib formalization proving sharp per-size matching-count bounds in triangulated convex polygons, with all 5 compared theorems proved unconditionally (zero sorry in any proof, zero native_decide, zero external Lean barriers, standard axioms only). For every triangulation G of a convex n-gon (n >= 3) and every matching size k >= 0, the number m_k(G) of k-edge matchings is at most m_k(Z_n), where Z_n is the zigzag triangulation (square of the n-vertex path). Moreover, for every n >= 6 and every integer k with 2 <= k and 2k < n, equality m_k(G) = m_k(Z_n) holds if and only if G is isomorphic to Z_n. The formalization also proves that Z_n is realized as a polygon triangulation, the four-term matching-count recurrence for Z_n, and the strict matching drop caused by deleting any internal vertex of Z_n. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/zigzag-triangulation-matchings"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05C35", "05C70", "05C31"]
+
+sources:
+  - title: "Sharp bounds for matchings of each size in polygon triangulations"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/zigzag-triangulation-matchings"
+    type: paper
+    location: "https://mathdiscoveries.org/results/zigzag-triangulation-matchings"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Companion research finding. All 5 compared theorems (zero external Lean barriers) are proved unconditionally in pure-kernel Lean 4.35. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "On the number of matchings in maximal outerplanar graphs"
+    authors:
+      - "Kexiang Xu"
+      - "Lihua Wei"
+    id: "doi:10.1007/s40314-026-03687-4"
+    type: paper
+    location: "https://doi.org/10.1007/s40314-026-03687-4"
+    relationship: background
+    author_endorsement: n/a
+    note: "Comput. Appl. Math. 45, Article 274 (2026). Full 13-page published PDF read: proves total Hosoya index maximization by P_n^2 = Z_n (Theorem 3.3) and minimization by the fan FA_n (Theorem 3.5) for n >= 9 using scalar Z-identities; does not prove per-size bounds m_k(G) <= m_k(Z_n) or per-k uniqueness; not invoked as an external axiom."
+  - title: "Maxima and minima of the Hosoya index and the Merrifield-Simmons index: a survey of results and techniques"
+    authors:
+      - "Stephan Wagner"
+      - "Ivan Gutman"
+    id: "doi:10.1007/s10440-010-9575-5"
+    type: paper
+    location: "https://doi.org/10.1007/s10440-010-9575-5"
+    relationship: background
+    author_endorsement: n/a
+    note: "Acta Appl. Math. 112 (2010), 323-346. Background survey on Hosoya index bounds; paywalled full text unread, not invoked as an external axiom."
+  - title: "Bounds on the Fibonacci Number of a Maximal Outerplanar Graph"
+    authors:
+      - "A. F. Alameddine"
+    id: "https://www.fq.math.ca/Scanned/36-3/alameddine.pdf"
+    type: paper
+    location: "https://www.fq.math.ca/Scanned/36-3/alameddine.pdf"
+    relationship: background
+    author_endorsement: n/a
+    note: "Fibonacci Quart. 36(3) (1998), 206-210. Background on independent-set counts in maximal outerplanar graphs; full text unread, not invoked as an external axiom."
+  - title: "Triangle read by rows: T(n,k) = number of k-matchings in the graph obtained by a zig-zag triangulation of a convex n-gon"
+    authors:
+      - "Emeric Deutsch"
+    id: "https://oeis.org/A101350"
+    type: other
+    location: "https://oeis.org/A101350"
+    relationship: background
+    author_endorsement: n/a
+    note: "OEIS Entry A101350 (Dec 25, 2004). Records the k-matching triangle of Z_n and generating function 1/(1 - z - tz^2 - tz^3 - t^2z^4) (equivalent to Proposition 4); full OEIS entry read, proved self-containedly here without external axioms."
+
+related_formalizations: []
+
+status:
+  scope: "Standalone pure-kernel Lean 4.35 + Mathlib formalization of sharp per-size matching-count bounds in triangulated convex polygons, proving all 5 compared theorems in comparator.json unconditionally (zero external Lean barriers; ZigzagTriangulationMatchings/Verify.lean checks axioms on 42 explicitly declared public theorems and lemmas; ZigzagTriangulationMatchings/Sanity.lean provides 5 hypothesis-satisfiability witnesses and 10 affirmative/negative calibration tests covering all 5 specification definitions; the proved library uses zero sorry, zero native_decide, and standard axioms {propext, Classical.choice, Quot.sound} only, while Challenge.lean intentionally holds 5 Palomar Comparator sorry placeholders)."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with Lean 4.35.0 kernel checking (lake build, ZigzagTriangulationMatchings/Verify.lean axiom checks, and ZigzagTriangulationMatchings/Sanity.lean witness checks) and automated statement-fidelity checking recorded in ZigzagTriangulationMatchings/fidelity.json; raw prompt and session transcripts are unrecorded in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "cloud build VM"
+      prompting_notes: "Statement-first pure-kernel Lean 4.35 + Mathlib formalization; raw prompt transcripts and session logs are not archived in this repository."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author handled problem selection, workflow operation, and release curation without manually authoring or refereeing the proofs; AI systems handled proof discovery, Lean 4 formalization, and automated statement-fidelity checking documented in ZigzagTriangulationMatchings/fidelity.json, while the Lean 4.35.0 kernel (via lake build and ZigzagTriangulationMatchings/Verify.lean) performed mechanical proof checking (with Palomar Comparator verification running after submission). Raw prompt and session transcripts are unrecorded in this archive. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "None on the mathematical content of the per-size matching-count bound, uniqueness characterization, cyclic realization of Z_n, four-term benchmark recurrence, and internal vertex deletion inequality. Vertices of the convex n-gon and of Z_n are indexed on Fin n (0-based) rather than {1, ..., n} (1-based), which is order-isomorphic. All 5 compared theorems are proved unconditionally in pure-kernel Lean 4.35 with zero external Lean barriers."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: "Verified via local Lean 4.35 kernel build and Verify.lean axiom audit (42 explicitly listed declarations; 5 of 5 compared theorems in comparator.json; 0 sorry in the proved library and Solution.lean, 5 intentional Palomar Comparator sorry placeholders in Challenge.lean, 0 native_decide, standard axioms {propext, Classical.choice, Quot.sound} only; 5 hypothesis-satisfiability witnesses and 10 calibration tests in Sanity.lean). An automated statement-fidelity assessment documented in ZigzagTriangulationMatchings/fidelity.json mapped and compared all 5 formal theorem statements and all 5 exposed definitions in Challenge.lean against the 5 informal mathematical claims of the companion finding and the sanity/axiom evidence, recording 5 of 5 claims exact, 0 blocking discrepancies, and 0 spec footguns. Independent mechanical Palomar Comparator verification runs in the Palomar submission pipeline. No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "ZigzagTriangulationMatchings"
+  theorems:
+    - name: "zigzag_is_triangulation"
+      informal: "For every integer n >= 3, there exists a polygon triangulation G of a convex n-gon that is isomorphic to the zigzag graph Z_n (the square of the n-vertex path)."
+    - name: "zigzag_matchingCount_bound"
+      informal: "For every polygon triangulation G of a convex n-gon (n >= 3) and every integer k >= 0, the number m_k(G) of k-edge matchings satisfies m_k(G) <= m_k(Z_n)."
+    - name: "zigzag_matchingCount_eq_iff"
+      informal: "For every n >= 6, every polygon triangulation G of a convex n-gon, and every integer k with 2 <= k and 2k < n, equality m_k(G) = m_k(Z_n) holds if and only if G is isomorphic to Z_n."
+    - name: "zigzag_matchingCount_recurrence"
+      informal: "For every s, k >= 0, the matching counts of Z_{s+4} satisfy M_{s+4} = M_{s+3} + x M_{s+2} + x M_{s+1} + x^2 M_s."
+    - name: "zigzag_delete_internal_lt"
+      informal: "For every s >= 0, every internal vertex d of Z_{s+4} (0 < d < s + 3), and every q >= 1 with 2q <= s + 3, deleting d strictly lowers the q-matching count below that of Z_{s+3}."

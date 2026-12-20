@@ -1,0 +1,78 @@
+{
+  "schema_version": 2,
+  "discipline": "pure-math",
+  "target": "ZigzagTriangulationMatchings",
+  "spec_module": "Challenge",
+  "sources_sha256": "31606d73cd96b13e7779e468bf5a8d3fa12c07a492ea629b490ccf3a994321b2",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "external_hypotheses": [],
+  "open_problems": [],
+  "claims": [
+    {
+      "claim_id": "C1",
+      "is_main": true,
+      "role": "main",
+      "lean_theorem": "ZigzagTriangulationMatchings.zigzag_is_triangulation",
+      "lean_statement_sha256": "6f2b6d6a4ed4a1d646cb481013b0fde91a9884a437f52814e59043d344d81018",
+      "nonvacuous_witness": "ZigzagTriangulationMatchings.Sanity.zigzag_is_triangulation_nonvacuous",
+      "informal_statement": "For every integer $n \\ge 3$, there exists a triangulated convex $n$-gon whose graph $G$ on $\\mathrm{Fin}\\,n$ satisfies `IsPolygonTriangulation G` and is isomorphic to $Z_n$ (`Nonempty (G ≃g zigzagGraph n)`).",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C2",
+      "is_main": true,
+      "role": "main",
+      "lean_theorem": "ZigzagTriangulationMatchings.zigzag_matchingCount_bound",
+      "lean_statement_sha256": "8ee86f475d9baa4a257a6b4c5d420a6825efbb184759e42e92bd02f8eda734ae",
+      "nonvacuous_witness": "ZigzagTriangulationMatchings.Sanity.zigzag_matchingCount_bound_nonvacuous",
+      "informal_statement": "For every integer $n$, every polygon triangulation graph $G$ on $\\mathrm{Fin}\\,n$ (`IsPolygonTriangulation G`), and every $k \\in \\mathbb{N}$, $m_k(G) \\le m_k(Z_n)$ (in particular for all $n \\ge 6$ and all $2 \\le k \\le \\lfloor n/2 \\rfloor$, including perfect matchings).",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C3",
+      "is_main": true,
+      "role": "main",
+      "lean_theorem": "ZigzagTriangulationMatchings.zigzag_matchingCount_eq_iff",
+      "lean_statement_sha256": "241327717d02fdc216f51e64040462923a17d1a0674feb8b1814ce8c17e49870",
+      "nonvacuous_witness": "ZigzagTriangulationMatchings.Sanity.zigzag_matchingCount_eq_iff_nonvacuous",
+      "informal_statement": "For every integer $n \\ge 6$, every polygon triangulation graph $G$ on $\\mathrm{Fin}\\,n$ (`IsPolygonTriangulation G`), and every integer $k$ with $2 \\le k$ and $2k < n$, equality $m_k(G) = m_k(Z_n)$ holds if and only if $G$ is isomorphic to $Z_n$ (`Nonempty (G ≃g zigzagGraph n)`). No uniqueness assertion is made when $2k = n$.",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C4",
+      "is_main": false,
+      "role": "supporting",
+      "lean_theorem": "ZigzagTriangulationMatchings.zigzag_matchingCount_recurrence",
+      "lean_statement_sha256": "daf977a7f2dd171c74246f8913b7de4f597926eb5fb2f380a1f7be41ac3a7a0f",
+      "nonvacuous_witness": "ZigzagTriangulationMatchings.Sanity.zigzag_matchingCount_recurrence_nonvacuous",
+      "informal_statement": "For every s, k >= 0, the matching counts of Z_{s+4} satisfy M_{s+4} = M_{s+3} + x M_{s+2} + x M_{s+1} + x^2 M_s.",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C5",
+      "is_main": false,
+      "role": "supporting",
+      "lean_theorem": "ZigzagTriangulationMatchings.zigzag_delete_internal_lt",
+      "lean_statement_sha256": "82a270d93ee3c6c2adf42a25f0e9c7f8f087bd891dcbd56a7e2a25c53113f3b4",
+      "nonvacuous_witness": "ZigzagTriangulationMatchings.Sanity.zigzag_delete_internal_lt_nonvacuous",
+      "informal_statement": "For every s >= 0, every internal vertex d of Z_{s+4} (0 < d < s + 3), and every q >= 1 with 2q <= s + 3, deleting d strictly lowers the q-matching count below that of Z_{s+3}.",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    }
+  ],
+  "footgun_signoffs": [],
+  "scope": {
+    "summary": "Audit of the 5 definitions and 5 compared theorem statements of Challenge.lean against the informal claim ledger, with the witnesses, calibration tests, axiom output, comparator.json and formalization.yaml.",
+    "disclosures": [
+      "sources_sha256 was matched to the receipt but not recomputed, because it covers files that were not supplied.",
+      "The finite checks cover C1-C3 for 3 <= n <= 12 over all labelled triangulations, C4 for s <= 36 and k <= 24, and C5 for s <= 20. They test the statements and are not a proof.",
+      "Literature and novelty statements in the ledger were not audited.",
+      "No human mathematician has yet refereed the proof."
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "title": "ZigzagTriangulationMatchings: Sharp bounds for matchings of each size in polygon triangulations",
+  "upload_type": "software",
+  "description": "Unconditional pure-kernel Lean 4 (v4.35.0) formalization proving that among all triangulations G of a convex n-gon (n >= 3), the zigzag triangulation Z_n maximizes the number m_k(G) of k-edge matchings for every k >= 0, and is the unique maximizer up to graph isomorphism for every n >= 6 and 2 <= k with 2k < n. Five compared theorems are verified with zero external hypotheses. No human mathematician has yet refereed the proof; constructed with AI systems. https://mathdiscoveries.org/results/zigzag-triangulation-matchings",
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "license": "apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "combinatorics",
+    "polygon triangulations",
+    "matching polynomial",
+    "zigzag triangulation"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/zigzag-triangulation-matchings",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/s40314-026-03687-4",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/s10440-010-9575-5",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ]
+}

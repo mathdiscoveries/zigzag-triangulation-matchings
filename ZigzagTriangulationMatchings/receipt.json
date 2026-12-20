@@ -1,0 +1,936 @@
+{
+  "status": "PASS",
+  "verify_file": "ZigzagTriangulationMatchings/Verify.lean",
+  "print_axioms_statements": 42,
+  "kernel_bound": true,
+  "spec_footguns": [],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 5,
+    "exact_lean_claims": 5,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 5,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "target": "ZigzagTriangulationMatchings",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "ZigzagTriangulationMatchings/Sanity.lean",
+  "source_files": 8,
+  "sources_sha256": "31606d73cd96b13e7779e468bf5a8d3fa12c07a492ea629b490ccf3a994321b2",
+  "per_file_sha256": {
+    "ZigzagTriangulationMatchings.lean": "6f18092738f451020b3f5fda7c013a25f32f317cc619c321c367bd7efa1fa946",
+    "ZigzagTriangulationMatchings/Defs.lean": "cdc458f4bb496c7de5df160481709d153761404071446174a1c70d4836bb889d",
+    "ZigzagTriangulationMatchings/Main.lean": "18171ab53da5a3d59aa2e042731a0151954a15e78d87392e421f2d351a332597",
+    "ZigzagTriangulationMatchings/Matching.lean": "6a140fd719dbed726c3e2873ac8036f3f507c9d12fa23288a00326b277794cff",
+    "ZigzagTriangulationMatchings/Polygon.lean": "657b341649a6f3e654d27356155b341c0d7d124dda365700f161f8c62ffe93f2",
+    "ZigzagTriangulationMatchings/Sanity.lean": "213a9c691524d682ceb8159cbb0340f031d9e89751cc6b1f9681ca3d050e3d53",
+    "ZigzagTriangulationMatchings/Verify.lean": "39a386564aca51bbd26c8ef43ccc30b426f6559e395996d95f0e128e01c011fb",
+    "ZigzagTriangulationMatchings/Zigzag.lean": "7ebcf310f62326dcb4152c3a6d0f01b63bf18f85d745fbbed30f03c60b1dfa14"
+  },
+  "inputs_sha256": {
+    "ZigzagTriangulationMatchings/Verify.lean": "39a386564aca51bbd26c8ef43ccc30b426f6559e395996d95f0e128e01c011fb",
+    "ZigzagTriangulationMatchings.lean": "6f18092738f451020b3f5fda7c013a25f32f317cc619c321c367bd7efa1fa946",
+    "ZigzagTriangulationMatchings/Defs.lean": "cdc458f4bb496c7de5df160481709d153761404071446174a1c70d4836bb889d",
+    "ZigzagTriangulationMatchings/Main.lean": "18171ab53da5a3d59aa2e042731a0151954a15e78d87392e421f2d351a332597",
+    "ZigzagTriangulationMatchings/Matching.lean": "6a140fd719dbed726c3e2873ac8036f3f507c9d12fa23288a00326b277794cff",
+    "ZigzagTriangulationMatchings/Polygon.lean": "657b341649a6f3e654d27356155b341c0d7d124dda365700f161f8c62ffe93f2",
+    "ZigzagTriangulationMatchings/Zigzag.lean": "7ebcf310f62326dcb4152c3a6d0f01b63bf18f85d745fbbed30f03c60b1dfa14",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "efea728cfc1983cc672e4cf757304635c10d13966e3e7c8d4ea3318df1f13c9b"
+  },
+  "per_file_code_signatures": {
+    "ZigzagTriangulationMatchings.lean": {
+      "code_sha256": "80fd80049635577387d84d5396e3202dbfeb6862da8d0effe9f59e71dbee3284",
+      "code_lines": 3,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ZigzagTriangulationMatchings/Defs.lean": {
+      "code_sha256": "ef0c09a3f9ebe1f069242e70de283d1b3a40b81d626ae4e3e8de2ce330aeb534",
+      "code_lines": 36,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ZigzagTriangulationMatchings/Main.lean": {
+      "code_sha256": "5825127a4a6a0b15f2718975ae9dad8dd4e6326111d7a52f67575519c134c0ea",
+      "code_lines": 998,
+      "doc_slots": [
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          669,
+          false,
+          "decl_doc"
+        ],
+        [
+          963,
+          false,
+          "decl_doc"
+        ],
+        [
+          966,
+          false,
+          "decl_doc"
+        ],
+        [
+          971,
+          false,
+          "decl_doc"
+        ],
+        [
+          980,
+          false,
+          "decl_doc"
+        ],
+        [
+          992,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ZigzagTriangulationMatchings/Matching.lean": {
+      "code_sha256": "def778989a1dd4c4a89fd5a6989812a7ee1c5242f4fe81c67fce70d4c60053d8",
+      "code_lines": 660,
+      "doc_slots": [
+        [
+          13,
+          false,
+          "mod_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          192,
+          false,
+          "decl_doc"
+        ],
+        [
+          336,
+          false,
+          "decl_doc"
+        ],
+        [
+          379,
+          false,
+          "decl_doc"
+        ],
+        [
+          385,
+          false,
+          "decl_doc"
+        ],
+        [
+          392,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ZigzagTriangulationMatchings/Polygon.lean": {
+      "code_sha256": "a97a8997fbee2957291029e58a6890cf50f27880fcbb0a43ebd4f881d02b659b",
+      "code_lines": 1341,
+      "doc_slots": [
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          15,
+          false,
+          "mod_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          151,
+          false,
+          "decl_doc"
+        ],
+        [
+          190,
+          false,
+          "decl_doc"
+        ],
+        [
+          214,
+          false,
+          "decl_doc"
+        ],
+        [
+          217,
+          false,
+          "mod_doc"
+        ],
+        [
+          217,
+          false,
+          "decl_doc"
+        ],
+        [
+          243,
+          false,
+          "decl_doc"
+        ],
+        [
+          287,
+          false,
+          "decl_doc"
+        ],
+        [
+          331,
+          false,
+          "decl_doc"
+        ],
+        [
+          360,
+          false,
+          "mod_doc"
+        ],
+        [
+          360,
+          false,
+          "decl_doc"
+        ],
+        [
+          393,
+          false,
+          "decl_doc"
+        ],
+        [
+          511,
+          false,
+          "decl_doc"
+        ],
+        [
+          575,
+          false,
+          "decl_doc"
+        ],
+        [
+          648,
+          false,
+          "decl_doc"
+        ],
+        [
+          676,
+          false,
+          "decl_doc"
+        ],
+        [
+          825,
+          false,
+          "mod_doc"
+        ],
+        [
+          837,
+          false,
+          "decl_doc"
+        ],
+        [
+          1068,
+          false,
+          "mod_doc"
+        ],
+        [
+          1071,
+          false,
+          "decl_doc"
+        ],
+        [
+          1172,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ZigzagTriangulationMatchings/Sanity.lean": {
+      "code_sha256": "aa08e6d27a5bdb6d21488a62a2f4b6ea8eef602078b7d7df7c5e729bdc4b16d3",
+      "code_lines": 141,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          30,
+          false,
+          "mod_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          94,
+          false,
+          "decl_doc"
+        ],
+        [
+          97,
+          false,
+          "decl_doc"
+        ],
+        [
+          100,
+          false,
+          "decl_doc"
+        ],
+        [
+          111,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ZigzagTriangulationMatchings/Verify.lean": {
+      "code_sha256": "adf698bb807cdb00eedd4fd1ae86b7337eb210714fb9fee5b31e913aca1fd4c9",
+      "code_lines": 47,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "ZigzagTriangulationMatchings/Zigzag.lean": {
+      "code_sha256": "c529c1fc59ce89982f22b6ebb6fa9768a9ab4ac6e7a09deaad932911857adf27",
+      "code_lines": 962,
+      "doc_slots": [
+        [
+          15,
+          false,
+          "mod_doc"
+        ],
+        [
+          18,
+          false,
+          "mod_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ],
+        [
+          128,
+          false,
+          "mod_doc"
+        ],
+        [
+          317,
+          false,
+          "decl_doc"
+        ],
+        [
+          439,
+          false,
+          "mod_doc"
+        ],
+        [
+          439,
+          false,
+          "decl_doc"
+        ],
+        [
+          441,
+          false,
+          "decl_doc"
+        ],
+        [
+          443,
+          false,
+          "decl_doc"
+        ],
+        [
+          618,
+          false,
+          "decl_doc"
+        ],
+        [
+          693,
+          false,
+          "decl_doc"
+        ],
+        [
+          710,
+          false,
+          "mod_doc"
+        ],
+        [
+          710,
+          false,
+          "decl_doc"
+        ],
+        [
+          848,
+          false,
+          "decl_doc"
+        ],
+        [
+          915,
+          false,
+          "mod_doc"
+        ],
+        [
+          915,
+          false,
+          "decl_doc"
+        ],
+        [
+          924,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "efea728cfc1983cc672e4cf757304635c10d13966e3e7c8d4ea3318df1f13c9b",
+    "lakefile.toml": "08df9a155afe853350ae2be25d452b63604689cd3938b483f887b2435cb76e2a"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "ZigzagTriangulationMatchings.Sanity.sanity_not_isBoundaryEdge_diag",
+      "ZigzagTriangulationMatchings.Sanity.zigzag_is_triangulation_nonvacuous",
+      "ZigzagTriangulationMatchings.Sanity.zigzag_matchingCount_recurrence_nonvacuous",
+      "ZigzagTriangulationMatchings.Sanity.sanity_isPolygonTriangulation_k3",
+      "ZigzagTriangulationMatchings.Sanity.sanity_zigzagGraph_adj_02",
+      "ZigzagTriangulationMatchings.Sanity.zigzag_matchingCount_eq_iff_nonvacuous",
+      "ZigzagTriangulationMatchings.Sanity.sanity_matchingCount_z3_k2_ne_one",
+      "ZigzagTriangulationMatchings.Sanity.sanity_not_isNonCrossing_top4",
+      "ZigzagTriangulationMatchings.Sanity.zigzag_matchingCount_bound_nonvacuous",
+      "ZigzagTriangulationMatchings.Sanity.sanity_zigzagGraph_not_adj_03",
+      "ZigzagTriangulationMatchings.Sanity.sanity_isBoundaryEdge_wraparound",
+      "ZigzagTriangulationMatchings.Sanity.sanity_isNonCrossing_bot",
+      "ZigzagTriangulationMatchings.Sanity.sanity_matchingCount_zero_z4",
+      "ZigzagTriangulationMatchings.Sanity.zigzag_delete_internal_lt_nonvacuous",
+      "ZigzagTriangulationMatchings.Sanity.sanity_not_isPolygonTriangulation_c4"
+    ],
+    "nonvacuous_witnesses": 4,
+    "positive_tests": 5,
+    "negative_tests": 5,
+    "errors": []
+  },
+  "declarations_verified": 42,
+  "axioms_stdout_sha256": "d2c5a76297a7a9c0f1f6a7ddb6a612f47025fddf599b8f6b069f7fb26b4fad92",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "ZigzagTriangulationMatchings.zigzag_is_triangulation": "∀ (n : Nat),   instLENat.le 3 n →     Exists fun G =>       And (ZigzagTriangulationMatchings.IsPolygonTriangulation G)         (Nonempty (G.Iso (ZigzagTriangulationMatchings.zigzagGraph n)))",
+      "ZigzagTriangulationMatchings.zigzag_matchingCount_bound": "∀ {n : Nat} (G : SimpleGraph (Fin n)),   ZigzagTriangulationMatchings.IsPolygonTriangulation G →     ∀ (k : Nat),       instLENat.le (ZigzagTriangulationMatchings.matchingCount G k)         (ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.zigzagGraph n) k)",
+      "ZigzagTriangulationMatchings.zigzag_matchingCount_eq_iff": "∀ {n : Nat},   instLENat.le 6 n →     ∀ (G : SimpleGraph (Fin n)),       ZigzagTriangulationMatchings.IsPolygonTriangulation G →         ∀ (k : Nat),           instLENat.le 2 k →             instLTNat.lt (instHMul.hMul 2 k) n →               Iff                 (Eq (ZigzagTriangulationMatchings.matchingCount G k)                   (ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.zigzagGraph n) k))                 (Nonempty (G.Iso (ZigzagTriangulationMatchings.zigzagGraph n)))",
+      "ZigzagTriangulationMatchings.zigzag_matchingCount_recurrence": "∀ (s k : Nat),   Eq (ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.zigzagGraph (instHAdd.hAdd s 4)) k)     (ZigzagTriangulationMatchings.zigzag_matchingCount_recurrence.match_1 (fun k => Nat) k (fun _ => 1)       (fun _ =>         instHAdd.hAdd           (instHAdd.hAdd             (ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.zigzagGraph (instHAdd.hAdd s 3))               1)             (ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.zigzagGraph (instHAdd.hAdd s 2))               0))           (ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.zigzagGraph (instHAdd.hAdd s 1)) 0))       fun k =>       instHAdd.hAdd         (instHAdd.hAdd           (instHAdd.hAdd             (ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.zigzagGraph (instHAdd.hAdd s 3))               (instHAdd.hAdd k 2))             (ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.zigzagGraph (instHAdd.hAdd s 2))               (instHAdd.hAdd k 1)))           (ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.zigzagGraph (instHAdd.hAdd s 1))             (instHAdd.hAdd k 1)))         (ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.zigzagGraph s) k))",
+      "ZigzagTriangulationMatchings.zigzag_delete_internal_lt": "∀ (s : Nat) (d : Fin (instHAdd.hAdd s 4)),   instLTNat.lt 0 d.val →     instLTNat.lt d.val (instHAdd.hAdd s 3) →       ∀ (q : Nat),         instLENat.le 1 q →           instLENat.le (instHMul.hMul 2 q) (instHAdd.hAdd s 3) →             instLTNat.lt               (ZigzagTriangulationMatchings.matchingCount                 (SimpleGraph.induce (Set.ofPred fun v => Ne v d)                   (ZigzagTriangulationMatchings.zigzagGraph (instHAdd.hAdd s 4)))                 q)               (ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.zigzagGraph (instHAdd.hAdd s 3))                 q)",
+      "ZigzagTriangulationMatchings.matchingCount_eq_card": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V) (k : Nat),   Eq (ZigzagTriangulationMatchings.matchingCount G k) (ZigzagTriangulationMatchings.matchingSet G k).card",
+      "ZigzagTriangulationMatchings.mem_matchingSet": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V} {k : Nat} {M : Finset (Sym2 V)},   Iff (SetLike.instMembership.mem (ZigzagTriangulationMatchings.matchingSet G k) M)     (And (∀ (e : Sym2 V), SetLike.instMembership.mem M e → SetLike.instMembership.mem G.edgeFinset e)       (And (Eq M.card k)         (∀ (e₁ : Sym2 V),           SetLike.instMembership.mem M e₁ →             ∀ (e₂ : Sym2 V),               SetLike.instMembership.mem M e₂ →                 Ne e₁ e₂ → ∀ (v : V), Not (And (SetLike.instMembership.mem e₁ v) (SetLike.instMembership.mem e₂ v)))))",
+      "ZigzagTriangulationMatchings.matchingCount_zero": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V),   Eq (ZigzagTriangulationMatchings.matchingCount G 0) 1",
+      "ZigzagTriangulationMatchings.matchingCount_one": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V),   Eq (ZigzagTriangulationMatchings.matchingCount G 1) G.edgeFinset.card",
+      "ZigzagTriangulationMatchings.matchingCount_mono": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G H : SimpleGraph V},   SimpleGraph.instLE.le G H →     ∀ (k : Nat),       instLENat.le (ZigzagTriangulationMatchings.matchingCount G k) (ZigzagTriangulationMatchings.matchingCount H k)",
+      "ZigzagTriangulationMatchings.matchingCount_lt_of_witness": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] {G H : SimpleGraph V},   SimpleGraph.instLE.le G H →     ∀ {k : Nat} (M : Finset (Sym2 V)),       SetLike.instMembership.mem (ZigzagTriangulationMatchings.matchingSet H k) M →         Not (SetLike.instMembership.mem (ZigzagTriangulationMatchings.matchingSet G k) M) →           instLTNat.lt (ZigzagTriangulationMatchings.matchingCount G k) (ZigzagTriangulationMatchings.matchingCount H k)",
+      "ZigzagTriangulationMatchings.matchingCount_congr": "∀ {V : Type u_1} {W : Type u_2} [inst : Fintype V] [inst_1 : DecidableEq V] [inst_2 : Fintype W]   [inst_3 : DecidableEq W] {G : SimpleGraph V} {H : SimpleGraph W} (φ : G.Iso H) (k : Nat),   Eq (ZigzagTriangulationMatchings.matchingCount G k) (ZigzagTriangulationMatchings.matchingCount H k)",
+      "ZigzagTriangulationMatchings.matchingCount_induce_mono": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V) {s t : Set V},   Set.instLE.le s t →     ∀ (k : Nat),       instLENat.le (ZigzagTriangulationMatchings.matchingCount (SimpleGraph.induce s G) k)         (ZigzagTriangulationMatchings.matchingCount (SimpleGraph.induce t G) k)",
+      "ZigzagTriangulationMatchings.matchingCount_split_vertex": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V) (v : V) (k : Nat),   Eq (ZigzagTriangulationMatchings.matchingCount G (instHAdd.hAdd k 1))     (instHAdd.hAdd       (ZigzagTriangulationMatchings.matchingCount (SimpleGraph.induce (Set.ofPred fun x => Ne x v) G)         (instHAdd.hAdd k 1))       ((G.neighborFinset v).sum fun u =>         ZigzagTriangulationMatchings.matchingCount (SimpleGraph.induce (Set.ofPred fun x => And (Ne x v) (Ne x u)) G)           k))",
+      "ZigzagTriangulationMatchings.matchingCount_split_deg1": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V) {v c : V},   Eq (G.neighborFinset v) (Finset.instSingleton.singleton c) →     ∀ (k : Nat),       Eq (ZigzagTriangulationMatchings.matchingCount G (instHAdd.hAdd k 1))         (instHAdd.hAdd           (ZigzagTriangulationMatchings.matchingCount (SimpleGraph.induce (Set.ofPred fun x => Ne x v) G)             (instHAdd.hAdd k 1))           (ZigzagTriangulationMatchings.matchingCount (SimpleGraph.induce (Set.ofPred fun x => And (Ne x v) (Ne x c)) G)             k))",
+      "ZigzagTriangulationMatchings.matchingCount_cut_vertex": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V) (S T : Set V) (w : V),   Set.instMembership.mem S w →     Set.instMembership.mem T w →       (∀ (x : V), Set.instMembership.mem S x → Set.instMembership.mem T x → Eq x w) →         (∀ (u v : V),             G.Adj u v →               Or (And (Set.instMembership.mem S u) (Set.instMembership.mem S v))                 (And (Set.instMembership.mem T u) (Set.instMembership.mem T v))) →           ∀ (k : Nat),             Eq (ZigzagTriangulationMatchings.matchingCount G k)               ((Finset.range (instHAdd.hAdd k 1)).sum fun a =>                 instHAdd.hAdd                   (instHMul.hMul (ZigzagTriangulationMatchings.matchingCount (SimpleGraph.induce S G) a)                     (ZigzagTriangulationMatchings.matchingCount                       (SimpleGraph.induce (Set.instSDiff.sdiff T (Set.instSingletonSet.singleton w)) G)                       (instHSub.hSub k a)))                   (instHMul.hMul                     (ZigzagTriangulationMatchings.matchingCount                       (SimpleGraph.induce (Set.instSDiff.sdiff S (Set.instSingletonSet.singleton w)) G) a)                     (instHSub.hSub                       (ZigzagTriangulationMatchings.matchingCount (SimpleGraph.induce T G) (instHSub.hSub k a))                       (ZigzagTriangulationMatchings.matchingCount                         (SimpleGraph.induce (Set.instSDiff.sdiff T (Set.instSingletonSet.singleton w)) G)                         (instHSub.hSub k a)))))",
+      "ZigzagTriangulationMatchings.zigzagTriang_boundary": "∀ {n : Nat},   instLENat.le 3 n →     ∀ {u v : Fin n},       ZigzagTriangulationMatchings.IsBoundaryEdge u v → (ZigzagTriangulationMatchings.zigzagTriang n).Adj u v",
+      "ZigzagTriangulationMatchings.zigzagTriang_nonCrossing": "∀ (n : Nat), ZigzagTriangulationMatchings.IsNonCrossing (ZigzagTriangulationMatchings.zigzagTriang n)",
+      "ZigzagTriangulationMatchings.zigzagTriang_maximal": "∀ {n : Nat} (H : SimpleGraph (Fin n)),   SimpleGraph.instLE.le (ZigzagTriangulationMatchings.zigzagTriang n) H →     ZigzagTriangulationMatchings.IsNonCrossing H → Eq H (ZigzagTriangulationMatchings.zigzagTriang n)",
+      "ZigzagTriangulationMatchings.zigzagTriang_isPolygonTriangulation": "∀ {n : Nat},   instLENat.le 3 n → ZigzagTriangulationMatchings.IsPolygonTriangulation (ZigzagTriangulationMatchings.zigzagTriang n)",
+      "ZigzagTriangulationMatchings.zigzag_is_triangulation_aux": "∀ (n : Nat),   instLENat.le 3 n →     Exists fun G =>       And (ZigzagTriangulationMatchings.IsPolygonTriangulation G)         (Nonempty (G.Iso (ZigzagTriangulationMatchings.zigzagGraph n)))",
+      "ZigzagTriangulationMatchings.zigzag_matchingCount_recurrence_aux": "∀ (s k : Nat),   Eq (ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.zigzagGraph (instHAdd.hAdd s 4)) k)     (ZigzagTriangulationMatchings.zigzag_matchingCount_recurrence_aux.match_1 (fun k => Nat) k (fun _ => 1)       (fun _ =>         instHAdd.hAdd           (instHAdd.hAdd             (ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.zigzagGraph (instHAdd.hAdd s 3))               1)             (ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.zigzagGraph (instHAdd.hAdd s 2))               0))           (ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.zigzagGraph (instHAdd.hAdd s 1)) 0))       fun k =>       instHAdd.hAdd         (instHAdd.hAdd           (instHAdd.hAdd             (ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.zigzagGraph (instHAdd.hAdd s 3))               (instHAdd.hAdd k 2))             (ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.zigzagGraph (instHAdd.hAdd s 2))               (instHAdd.hAdd k 1)))           (ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.zigzagGraph (instHAdd.hAdd s 1))             (instHAdd.hAdd k 1)))         (ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.zigzagGraph s) k))",
+      "ZigzagTriangulationMatchings.matchingCount_le_card_zero": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SimpleGraph V) (k : Nat),   instLTNat.lt (Fintype.card V) (instHMul.hMul 2 k) → Eq (ZigzagTriangulationMatchings.matchingCount G k) 0",
+      "ZigzagTriangulationMatchings.zigM_eq_matchingCount": "∀ (n k : Nat),   Eq (ZigzagTriangulationMatchings.zigM n k)     (ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.zigzagGraph n) k)",
+      "ZigzagTriangulationMatchings.zigM_mono": "∀ (n k : Nat),   instLENat.le (ZigzagTriangulationMatchings.zigM n k) (ZigzagTriangulationMatchings.zigM (instHAdd.hAdd n 1) k)",
+      "ZigzagTriangulationMatchings.zigD_nonneg_and_pos": "∀ (i j : Nat),   instLENat.le 2 i →     instLENat.le 2 j →       And (∀ (q : Nat), Int.instLEInt.le 0 (ZigzagTriangulationMatchings.zigD i j q))         (∀ (q : Nat),           instLENat.le 1 q →             instLENat.le (instHAdd.hAdd (instHMul.hMul 2 q) 1) (instHSub.hSub (instHAdd.hAdd i j) 1) →               Int.instLTInt.lt 0 (ZigzagTriangulationMatchings.zigD i j q))",
+      "ZigzagTriangulationMatchings.two_convC_le": "∀ {i j q : Nat},   instLENat.le 2 i →     instLENat.le 2 j →       instLENat.le         (instHMul.hMul 2           (instHAdd.hAdd (ZigzagTriangulationMatchings.convM i (instHSub.hSub j 1) q)             (ZigzagTriangulationMatchings.convM (instHSub.hSub i 1) j q)))         (instHAdd.hAdd           (instHAdd.hAdd             (instHAdd.hAdd (ZigzagTriangulationMatchings.zigM (instHSub.hSub (instHAdd.hAdd i j) 1) q)               (ZigzagTriangulationMatchings.zigM (instHSub.hSub (instHAdd.hAdd i j) 2) q))             (ite (Eq q 0) 0               (ZigzagTriangulationMatchings.zigM (instHSub.hSub (instHAdd.hAdd i j) 3) (instHSub.hSub q 1))))           (instHMul.hMul 2 (ZigzagTriangulationMatchings.convM (instHSub.hSub i 1) (instHSub.hSub j 1) q)))",
+      "ZigzagTriangulationMatchings.two_convC_lt": "∀ {i j q : Nat},   instLENat.le 2 i →     instLENat.le 2 j →       instLENat.le 1 q →         instLENat.le (instHAdd.hAdd (instHMul.hMul 2 q) 1) (instHSub.hSub (instHAdd.hAdd i j) 1) →           instLTNat.lt             (instHMul.hMul 2               (instHAdd.hAdd (ZigzagTriangulationMatchings.convM i (instHSub.hSub j 1) q)                 (ZigzagTriangulationMatchings.convM (instHSub.hSub i 1) j q)))             (instHAdd.hAdd               (instHAdd.hAdd                 (instHAdd.hAdd (ZigzagTriangulationMatchings.zigM (instHSub.hSub (instHAdd.hAdd i j) 1) q)                   (ZigzagTriangulationMatchings.zigM (instHSub.hSub (instHAdd.hAdd i j) 2) q))                 (ite (Eq q 0) 0                   (ZigzagTriangulationMatchings.zigM (instHSub.hSub (instHAdd.hAdd i j) 3) (instHSub.hSub q 1))))               (instHMul.hMul 2 (ZigzagTriangulationMatchings.convM (instHSub.hSub i 1) (instHSub.hSub j 1) q)))",
+      "ZigzagTriangulationMatchings.zigzag_exists_matching_with_step2": "∀ {r : Nat},   instLENat.le 3 r →     ∀ {u : Nat} (hu : instLTNat.lt (instHAdd.hAdd u 2) r) {q : Nat},       instLENat.le 1 q →         instLENat.le (instHMul.hMul 2 q) r →           Exists fun M =>             And               (SetLike.instMembership.mem                 (ZigzagTriangulationMatchings.matchingSet (ZigzagTriangulationMatchings.zigzagGraph r) q) M)               (SetLike.instMembership.mem M (Sym2.mk ⟨u, ⋯⟩ ⟨instHAdd.hAdd u 2, hu⟩))",
+      "ZigzagTriangulationMatchings.zigzag_delete_internal_lt_aux": "∀ (s : Nat) (d : Fin (instHAdd.hAdd s 4)),   instLTNat.lt 0 d.val →     instLTNat.lt d.val (instHAdd.hAdd s 3) →       ∀ (q : Nat),         instLENat.le 1 q →           instLENat.le (instHMul.hMul 2 q) (instHAdd.hAdd s 3) →             instLTNat.lt               (ZigzagTriangulationMatchings.matchingCount                 (SimpleGraph.induce (Set.ofPred fun v => Ne v d)                   (ZigzagTriangulationMatchings.zigzagGraph (instHAdd.hAdd s 4)))                 q)               (ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.zigzagGraph (instHAdd.hAdd s 3))                 q)",
+      "ZigzagTriangulationMatchings.zigzagGraph_end_of_deg_le_two": "∀ {m : Nat},   instLENat.le 4 m →     ∀ (v : Fin m),       instLENat.le ((ZigzagTriangulationMatchings.zigzagGraph m).neighborFinset v).card 2 →         Or (Eq v.val 0) (Eq (instHAdd.hAdd v.val 1) m)",
+      "ZigzagTriangulationMatchings.isNonCrossing_comap_strictMono": "∀ {m n : Nat} {f : Fin m → Fin n},   StrictMono f →     ∀ {G : SimpleGraph (Fin n)},       ZigzagTriangulationMatchings.IsNonCrossing G → ZigzagTriangulationMatchings.IsNonCrossing (SimpleGraph.comap f G)",
+      "ZigzagTriangulationMatchings.isPolygonTriangulation_comap_finRot": "∀ {n : Nat} (r : Nat) {G : SimpleGraph (Fin n)},   ZigzagTriangulationMatchings.IsPolygonTriangulation G →     ZigzagTriangulationMatchings.IsPolygonTriangulation       (SimpleGraph.comap (EquivLike.toFunLike.coe (ZigzagTriangulationMatchings.finRot n r)) G)",
+      "ZigzagTriangulationMatchings.isPolygonTriangulation_comap_finRev": "∀ {n : Nat} {G : SimpleGraph (Fin n)},   ZigzagTriangulationMatchings.IsPolygonTriangulation G →     ZigzagTriangulationMatchings.IsPolygonTriangulation       (SimpleGraph.comap (EquivLike.toFunLike.coe (ZigzagTriangulationMatchings.finRev n)) G)",
+      "ZigzagTriangulationMatchings.nonCrossing_exists_triangulation": "∀ {n : Nat},   instLENat.le 3 n →     ∀ (G : SimpleGraph (Fin n)),       ZigzagTriangulationMatchings.IsNonCrossing G →         Exists fun T => And (SimpleGraph.instLE.le G T) (ZigzagTriangulationMatchings.IsPolygonTriangulation T)",
+      "ZigzagTriangulationMatchings.matchingCount_induce_le_zigM": "∀ {n m : Nat} {G : SimpleGraph (Fin n)},   ZigzagTriangulationMatchings.IsNonCrossing G →     ∀ (s : Set (Fin n)),       Eq (Fintype.card s.Elem) m →         ∀ (k : Nat),           (instLENat.le 3 m →               ∀ (T : SimpleGraph (Fin m)),                 ZigzagTriangulationMatchings.IsPolygonTriangulation T →                   instLENat.le (ZigzagTriangulationMatchings.matchingCount T k)                     (ZigzagTriangulationMatchings.zigM m k)) →             instLENat.le (ZigzagTriangulationMatchings.matchingCount (SimpleGraph.induce s G) k)               (ZigzagTriangulationMatchings.zigM m k)",
+      "ZigzagTriangulationMatchings.triangulation_adj_or_crosses": "∀ {n : Nat} {G : SimpleGraph (Fin n)},   ZigzagTriangulationMatchings.IsPolygonTriangulation G →     ∀ {u v : Fin n},       instLTFin.lt u v →         Not (G.Adj u v) →           Exists fun x =>             Exists fun y =>               And (instLTFin.lt x y)                 (And (G.Adj x y)                   (Or (And (instLTFin.lt u x) (And (instLTFin.lt x v) (instLTFin.lt v y)))                     (And (instLTFin.lt x u) (And (instLTFin.lt u y) (instLTFin.lt y v)))))",
+      "ZigzagTriangulationMatchings.triangulation_chord_split": "∀ {n : Nat} {G : SimpleGraph (Fin n)},   ZigzagTriangulationMatchings.IsPolygonTriangulation G →     ∀ {u v : Fin n} (huv : instLENat.le (instHAdd.hAdd u.val 2) v.val),       G.Adj u v →         let m := instHAdd.hAdd (instHSub.hSub v.val u.val) 1;         have f := fun i => ⟨instHAdd.hAdd u.val i.val, ⋯⟩;         And (ZigzagTriangulationMatchings.IsPolygonTriangulation (SimpleGraph.comap f G))           (∀ (x y : Fin n), instLTFin.lt u x → instLTFin.lt x v → G.Adj x y → And (instLEFin.le u y) (instLEFin.le y v))",
+      "ZigzagTriangulationMatchings.triangulation_exists_interior_ear": "∀ (n : Nat),   instLENat.le 4 n →     ∀ (G : SimpleGraph (Fin n)),       ZigzagTriangulationMatchings.IsPolygonTriangulation G →         Exists fun v =>           And (instLTNat.lt 0 v.val) (And (instLTNat.lt (instHAdd.hAdd v.val 1) n) (Eq (G.neighborFinset v).card 2))",
+      "ZigzagTriangulationMatchings.triangulation_exists_rot_ear": "∀ {n : Nat} (hn : instLENat.le 4 n) {G : SimpleGraph (Fin n)},   ZigzagTriangulationMatchings.IsPolygonTriangulation G →     Exists fun G' =>       And (ZigzagTriangulationMatchings.IsPolygonTriangulation G')         (And (Nonempty (G.Iso G'))           (And             (Eq (G'.neighborFinset ⟨0, ⋯⟩)               (Finset.instInsert.insert ⟨1, ⋯⟩ (Finset.instSingleton.singleton ⟨instHSub.hSub n 1, ⋯⟩)))             (And (G'.Adj ⟨1, ⋯⟩ ⟨instHSub.hSub n 1, ⋯⟩)               (ZigzagTriangulationMatchings.IsPolygonTriangulation                 (SimpleGraph.comap (fun i => ⟨instHAdd.hAdd i.val 1, ⋯⟩) G')))))",
+      "ZigzagTriangulationMatchings.triangulation_iso_zigzag_of_le_five": "∀ {n : Nat},   instLENat.le 3 n →     instLENat.le n 5 →       ∀ {G : SimpleGraph (Fin n)},         ZigzagTriangulationMatchings.IsPolygonTriangulation G →           Nonempty (G.Iso (ZigzagTriangulationMatchings.zigzagGraph n))",
+      "ZigzagTriangulationMatchings.triangulation_delete_non_ear_cut": "∀ {m : Nat},   instLENat.le 5 m →     ∀ {H : SimpleGraph (Fin m)},       ZigzagTriangulationMatchings.IsPolygonTriangulation H →         ∀ (u : Fin m),           instLENat.le 3 (H.neighborFinset u).card →             (∀ (s : Nat),                 instLENat.le 3 s →                   instLENat.le s (instHSub.hSub m 2) →                     ∀ (T : SimpleGraph (Fin s)),                       ZigzagTriangulationMatchings.IsPolygonTriangulation T →                         ∀ (r : Nat),                           instLENat.le (ZigzagTriangulationMatchings.matchingCount T r)                             (ZigzagTriangulationMatchings.zigM s r)) →               Exists fun i =>                 Exists fun j =>                   And (instLENat.le 2 i)                     (And (instLENat.le 2 j)                       (And (Eq (instHSub.hSub (instHAdd.hAdd i j) 1) (instHSub.hSub m 1))                         (∀ (q : Nat),                           instLENat.le                             (instHAdd.hAdd                               (ZigzagTriangulationMatchings.matchingCount                                 (SimpleGraph.induce (Set.ofPred fun x => Ne x u) H) q)                               (ZigzagTriangulationMatchings.convM (instHSub.hSub i 1) (instHSub.hSub j 1) q))                             (instHAdd.hAdd (ZigzagTriangulationMatchings.convM i (instHSub.hSub j 1) q)                               (ZigzagTriangulationMatchings.convM (instHSub.hSub i 1) j q)))))"
+    },
+    "verify_axiom_queries_count": 42,
+    "trusted_definition_surface": [
+      "ZigzagTriangulationMatchings.IsBoundaryEdge (ZigzagTriangulationMatchings.Defs)",
+      "ZigzagTriangulationMatchings.IsNonCrossing (ZigzagTriangulationMatchings.Defs)",
+      "ZigzagTriangulationMatchings.IsPolygonTriangulation (ZigzagTriangulationMatchings.Defs)",
+      "ZigzagTriangulationMatchings.convM (ZigzagTriangulationMatchings.Zigzag)",
+      "ZigzagTriangulationMatchings.finRev (ZigzagTriangulationMatchings.Polygon)",
+      "ZigzagTriangulationMatchings.finRev._proof_2 (ZigzagTriangulationMatchings.Polygon)",
+      "ZigzagTriangulationMatchings.finRev._proof_4 (ZigzagTriangulationMatchings.Polygon)",
+      "ZigzagTriangulationMatchings.finRot (ZigzagTriangulationMatchings.Polygon)",
+      "ZigzagTriangulationMatchings.finRot._f (ZigzagTriangulationMatchings.Polygon)",
+      "ZigzagTriangulationMatchings.finShift1 (ZigzagTriangulationMatchings.Polygon)",
+      "ZigzagTriangulationMatchings.finShift1._proof_10 (ZigzagTriangulationMatchings.Polygon)",
+      "ZigzagTriangulationMatchings.finShift1._proof_13 (ZigzagTriangulationMatchings.Polygon)",
+      "ZigzagTriangulationMatchings.finShift1._proof_16 (ZigzagTriangulationMatchings.Polygon)",
+      "ZigzagTriangulationMatchings.finShift1._proof_4 (ZigzagTriangulationMatchings.Polygon)",
+      "ZigzagTriangulationMatchings.finShift1._proof_6 (ZigzagTriangulationMatchings.Polygon)",
+      "ZigzagTriangulationMatchings.finShift1._proof_8 (ZigzagTriangulationMatchings.Polygon)",
+      "ZigzagTriangulationMatchings.finShift1.match_1 (ZigzagTriangulationMatchings.Polygon)",
+      "ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.Defs)",
+      "ZigzagTriangulationMatchings.matchingSet (ZigzagTriangulationMatchings.Matching)",
+      "ZigzagTriangulationMatchings.triangulation_chord_split._proof_2 (ZigzagTriangulationMatchings.Polygon)",
+      "ZigzagTriangulationMatchings.triangulation_exists_rot_ear._proof_2 (ZigzagTriangulationMatchings.Polygon)",
+      "ZigzagTriangulationMatchings.triangulation_exists_rot_ear._proof_4 (ZigzagTriangulationMatchings.Polygon)",
+      "ZigzagTriangulationMatchings.triangulation_exists_rot_ear._proof_6 (ZigzagTriangulationMatchings.Polygon)",
+      "ZigzagTriangulationMatchings.triangulation_zero_ear_props._proof_2 (ZigzagTriangulationMatchings.Polygon)",
+      "ZigzagTriangulationMatchings.zigC (ZigzagTriangulationMatchings.Zigzag)",
+      "ZigzagTriangulationMatchings.zigD (ZigzagTriangulationMatchings.Zigzag)",
+      "ZigzagTriangulationMatchings.zigM (ZigzagTriangulationMatchings.Zigzag)",
+      "ZigzagTriangulationMatchings.zigM._f (ZigzagTriangulationMatchings.Zigzag)",
+      "ZigzagTriangulationMatchings.zigM.match_1 (ZigzagTriangulationMatchings.Zigzag)",
+      "ZigzagTriangulationMatchings.zigM.match_3 (ZigzagTriangulationMatchings.Zigzag)",
+      "ZigzagTriangulationMatchings.zigzagEmbedding (ZigzagTriangulationMatchings.Zigzag)",
+      "ZigzagTriangulationMatchings.zigzagEmbedding._proof_12 (ZigzagTriangulationMatchings.Zigzag)",
+      "ZigzagTriangulationMatchings.zigzagEmbedding._proof_7 (ZigzagTriangulationMatchings.Zigzag)",
+      "ZigzagTriangulationMatchings.zigzagGraph (ZigzagTriangulationMatchings.Defs)",
+      "ZigzagTriangulationMatchings.zigzagGraph._proof_1 (ZigzagTriangulationMatchings.Defs)",
+      "ZigzagTriangulationMatchings.zigzagGraph._proof_2 (ZigzagTriangulationMatchings.Defs)",
+      "ZigzagTriangulationMatchings.zigzagInv (ZigzagTriangulationMatchings.Zigzag)",
+      "ZigzagTriangulationMatchings.zigzagInv._proof_2 (ZigzagTriangulationMatchings.Zigzag)",
+      "ZigzagTriangulationMatchings.zigzagInv._proof_4 (ZigzagTriangulationMatchings.Zigzag)",
+      "ZigzagTriangulationMatchings.zigzagPos (ZigzagTriangulationMatchings.Zigzag)",
+      "ZigzagTriangulationMatchings.zigzagPos._proof_2 (ZigzagTriangulationMatchings.Zigzag)",
+      "ZigzagTriangulationMatchings.zigzagPos._proof_4 (ZigzagTriangulationMatchings.Zigzag)",
+      "ZigzagTriangulationMatchings.zigzagTriang (ZigzagTriangulationMatchings.Zigzag)",
+      "ZigzagTriangulationMatchings.zigzag_exists_matching_with_step2._proof_2 (ZigzagTriangulationMatchings.Zigzag)",
+      "ZigzagTriangulationMatchings.zigzag_matchingCount_recurrence.match_1 (ZigzagTriangulationMatchings.Main)",
+      "ZigzagTriangulationMatchings.zigzag_matchingCount_recurrence_aux.match_1 (ZigzagTriangulationMatchings.Zigzag)"
+    ],
+    "custom_definition_count": 46,
+    "spec_comparator_checked": 11,
+    "spec_comparator_theorems_checked": 5,
+    "spec_comparator_definitions_checked": 6,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "ZigzagTriangulationMatchings.zigzag_is_triangulation": "∀ (n : ℕ), 3 ≤ n → ∃ (G : SimpleGraph (Fin n)), ZigzagTriangulationMatchings.IsPolygonTriangulation G ∧ Nonempty (G ≃g ZigzagTriangulationMatchings.zigzagGraph n)",
+      "ZigzagTriangulationMatchings.zigzag_matchingCount_bound": "∀ {n : ℕ} (G : SimpleGraph (Fin n)), ZigzagTriangulationMatchings.IsPolygonTriangulation G → ∀ (k : ℕ), ZigzagTriangulationMatchings.matchingCount G k ≤ ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.zigzagGraph n) k",
+      "ZigzagTriangulationMatchings.zigzag_matchingCount_eq_iff": "∀ {n : ℕ}, 6 ≤ n → ∀ (G : SimpleGraph (Fin n)), ZigzagTriangulationMatchings.IsPolygonTriangulation G → ∀ (k : ℕ), 2 ≤ k → 2 * k < n → (ZigzagTriangulationMatchings.matchingCount G k = ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.zigzagGraph n) k ↔ Nonempty (G ≃g ZigzagTriangulationMatchings.zigzagGraph n))",
+      "ZigzagTriangulationMatchings.zigzag_matchingCount_recurrence": "∀ (s k : ℕ),\n  ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.zigzagGraph (s + 4)) k =\n    match k with\n    | 0 => 1\n    | 1 => ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.zigzagGraph (s + 3)) 1 + ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.zigzagGraph (s + 2)) 0 + ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.zigzagGraph (s + 1)) 0\n    | k.succ.succ => ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.zigzagGraph (s + 3)) (k + 2) + ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.zigzagGraph (s + 2)) (k + 1) + ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.zigzagGraph (s + 1)) (k + 1) + ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.zigzagGraph s) k",
+      "ZigzagTriangulationMatchings.zigzag_delete_internal_lt": "∀ (s : ℕ) (d : Fin (s + 4)), 0 < ↑d → ↑d < s + 3 → ∀ (q : ℕ), 1 ≤ q → 2 * q ≤ s + 3 → ZigzagTriangulationMatchings.matchingCount (SimpleGraph.induce {v : Fin (s + 4) | v ≠ d} (ZigzagTriangulationMatchings.zigzagGraph (s + 4))) q < ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.zigzagGraph (s + 3)) q"
+    },
+    "statement_sha256": {
+      "ZigzagTriangulationMatchings.zigzag_is_triangulation": "6f2b6d6a4ed4a1d646cb481013b0fde91a9884a437f52814e59043d344d81018",
+      "ZigzagTriangulationMatchings.zigzag_matchingCount_bound": "8ee86f475d9baa4a257a6b4c5d420a6825efbb184759e42e92bd02f8eda734ae",
+      "ZigzagTriangulationMatchings.zigzag_matchingCount_eq_iff": "241327717d02fdc216f51e64040462923a17d1a0674feb8b1814ce8c17e49870",
+      "ZigzagTriangulationMatchings.zigzag_matchingCount_recurrence": "daf977a7f2dd171c74246f8913b7de4f597926eb5fb2f380a1f7be41ac3a7a0f",
+      "ZigzagTriangulationMatchings.zigzag_delete_internal_lt": "82a270d93ee3c6c2adf42a25f0e9c7f8f087bd891dcbd56a7e2a25c53113f3b4"
+    },
+    "binders": {
+      "ZigzagTriangulationMatchings.zigzag_is_triangulation": 2,
+      "ZigzagTriangulationMatchings.zigzag_matchingCount_bound": 4,
+      "ZigzagTriangulationMatchings.zigzag_matchingCount_eq_iff": 7,
+      "ZigzagTriangulationMatchings.zigzag_matchingCount_recurrence": 2,
+      "ZigzagTriangulationMatchings.zigzag_delete_internal_lt": 7
+    },
+    "witness_coverage": {
+      "ZigzagTriangulationMatchings.zigzag_is_triangulation": "required",
+      "ZigzagTriangulationMatchings.zigzag_matchingCount_bound": "required",
+      "ZigzagTriangulationMatchings.zigzag_matchingCount_eq_iff": "required",
+      "ZigzagTriangulationMatchings.zigzag_matchingCount_recurrence": "inapplicable",
+      "ZigzagTriangulationMatchings.zigzag_delete_internal_lt": "required"
+    },
+    "nonvacuity": {
+      "ZigzagTriangulationMatchings.zigzag_is_triangulation": "∃ (n : ℕ) (_ : 3 ≤ n), True",
+      "ZigzagTriangulationMatchings.zigzag_matchingCount_bound": "∃ (n : ℕ) (G : SimpleGraph (Fin n)) (_ : ZigzagTriangulationMatchings.IsPolygonTriangulation G) (k : ℕ), True",
+      "ZigzagTriangulationMatchings.zigzag_matchingCount_eq_iff": "∃ (n : ℕ) (_ : 6 ≤ n) (G : SimpleGraph (Fin n)) (_ : ZigzagTriangulationMatchings.IsPolygonTriangulation G) (k : ℕ) (_ : 2 ≤ k) (_ : 2 * k < n), True",
+      "ZigzagTriangulationMatchings.zigzag_matchingCount_recurrence": "∃ (s : ℕ) (k : ℕ), True",
+      "ZigzagTriangulationMatchings.zigzag_delete_internal_lt": "∃ (s : ℕ) (d : Fin (s + 4)) (_ : 0 < ↑d) (_ : ↑d < s + 3) (q : ℕ) (_ : 1 ≤ q) (_ : 2 * q ≤ s + 3), True"
+    },
+    "witnesses": {
+      "ZigzagTriangulationMatchings.zigzag_delete_internal_lt": [
+        "ZigzagTriangulationMatchings.Sanity.zigzag_delete_internal_lt_nonvacuous"
+      ],
+      "ZigzagTriangulationMatchings.zigzag_is_triangulation": [
+        "ZigzagTriangulationMatchings.Sanity.zigzag_is_triangulation_nonvacuous"
+      ],
+      "ZigzagTriangulationMatchings.zigzag_matchingCount_bound": [
+        "ZigzagTriangulationMatchings.Sanity.zigzag_matchingCount_bound_nonvacuous"
+      ],
+      "ZigzagTriangulationMatchings.zigzag_matchingCount_eq_iff": [
+        "ZigzagTriangulationMatchings.Sanity.zigzag_matchingCount_eq_iff_nonvacuous"
+      ],
+      "ZigzagTriangulationMatchings.zigzag_matchingCount_recurrence": []
+    },
+    "surface": [
+      "ZigzagTriangulationMatchings.zigzagGraph",
+      "ZigzagTriangulationMatchings.IsPolygonTriangulation",
+      "ZigzagTriangulationMatchings.IsNonCrossing",
+      "ZigzagTriangulationMatchings.IsBoundaryEdge",
+      "ZigzagTriangulationMatchings.matchingCount"
+    ],
+    "domain_model_surface": [
+      "ZigzagTriangulationMatchings.zigzagGraph",
+      "ZigzagTriangulationMatchings.IsPolygonTriangulation",
+      "ZigzagTriangulationMatchings.IsNonCrossing",
+      "ZigzagTriangulationMatchings.IsBoundaryEdge",
+      "ZigzagTriangulationMatchings.matchingCount"
+    ],
+    "footguns": [],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ZigzagTriangulationMatchings.IsBoundaryEdge"
+        ],
+        "name": "ZigzagTriangulationMatchings.Sanity.sanity_not_isBoundaryEdge_diag",
+        "statement": "¬ZigzagTriangulationMatchings.IsBoundaryEdge 0 2"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "ZigzagTriangulationMatchings.Sanity.zigzag_is_triangulation_nonvacuous",
+        "statement": "∃ (n : ℕ) (_ : 3 ≤ n), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "ZigzagTriangulationMatchings.Sanity.zigzag_matchingCount_recurrence_nonvacuous",
+        "statement": "∃ (x : ℕ) (x : ℕ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ZigzagTriangulationMatchings.IsPolygonTriangulation",
+          "ZigzagTriangulationMatchings.zigzagGraph"
+        ],
+        "name": "ZigzagTriangulationMatchings.Sanity.sanity_isPolygonTriangulation_k3",
+        "statement": "ZigzagTriangulationMatchings.IsPolygonTriangulation (ZigzagTriangulationMatchings.zigzagGraph 3)"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ZigzagTriangulationMatchings.zigzagGraph"
+        ],
+        "name": "ZigzagTriangulationMatchings.Sanity.sanity_zigzagGraph_adj_02",
+        "statement": "(ZigzagTriangulationMatchings.zigzagGraph 4).Adj 0 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ZigzagTriangulationMatchings.IsPolygonTriangulation"
+        ],
+        "name": "ZigzagTriangulationMatchings.Sanity.zigzag_matchingCount_eq_iff_nonvacuous",
+        "statement": "∃ (n : ℕ) (_ : 6 ≤ n) (G : SimpleGraph (Fin n)) (_ : ZigzagTriangulationMatchings.IsPolygonTriangulation G) (k : ℕ) (_ : 2 ≤ k) (_ : 2 * k < n), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ZigzagTriangulationMatchings.matchingCount",
+          "ZigzagTriangulationMatchings.zigzagGraph"
+        ],
+        "name": "ZigzagTriangulationMatchings.Sanity.sanity_matchingCount_z3_k2_ne_one",
+        "statement": "ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.zigzagGraph 3) 2 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ZigzagTriangulationMatchings.IsNonCrossing"
+        ],
+        "name": "ZigzagTriangulationMatchings.Sanity.sanity_not_isNonCrossing_top4",
+        "statement": "¬ZigzagTriangulationMatchings.IsNonCrossing ⊤"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ZigzagTriangulationMatchings.IsPolygonTriangulation"
+        ],
+        "name": "ZigzagTriangulationMatchings.Sanity.zigzag_matchingCount_bound_nonvacuous",
+        "statement": "∃ (n : ℕ) (G : SimpleGraph (Fin n)) (_ : ZigzagTriangulationMatchings.IsPolygonTriangulation G) (x : ℕ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ZigzagTriangulationMatchings.zigzagGraph"
+        ],
+        "name": "ZigzagTriangulationMatchings.Sanity.sanity_zigzagGraph_not_adj_03",
+        "statement": "¬(ZigzagTriangulationMatchings.zigzagGraph 4).Adj 0 3"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ZigzagTriangulationMatchings.IsBoundaryEdge"
+        ],
+        "name": "ZigzagTriangulationMatchings.Sanity.sanity_isBoundaryEdge_wraparound",
+        "statement": "ZigzagTriangulationMatchings.IsBoundaryEdge 0 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ZigzagTriangulationMatchings.IsNonCrossing"
+        ],
+        "name": "ZigzagTriangulationMatchings.Sanity.sanity_isNonCrossing_bot",
+        "statement": "ZigzagTriangulationMatchings.IsNonCrossing ⊥"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "ZigzagTriangulationMatchings.matchingCount",
+          "ZigzagTriangulationMatchings.zigzagGraph"
+        ],
+        "name": "ZigzagTriangulationMatchings.Sanity.sanity_matchingCount_zero_z4",
+        "statement": "ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.zigzagGraph 4) 0 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "ZigzagTriangulationMatchings.Sanity.zigzag_delete_internal_lt_nonvacuous",
+        "statement": "∃ (s : ℕ) (d : Fin (s + 4)) (_ : 0 < ↑d) (_ : ↑d < s + 3) (q : ℕ) (_ : 1 ≤ q) (_ : 2 * q ≤ s + 3), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "ZigzagTriangulationMatchings.IsPolygonTriangulation"
+        ],
+        "name": "ZigzagTriangulationMatchings.Sanity.sanity_not_isPolygonTriangulation_c4",
+        "statement": "¬ZigzagTriangulationMatchings.IsPolygonTriangulation (SimpleGraph.fromEdgeSet {s(0, 1), s(1, 2), s(2, 3), s(3, 0)})"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "ZigzagTriangulationMatchings.Sanity.sanity_isBoundaryEdge_wraparound",
+        "ZigzagTriangulationMatchings.Sanity.sanity_isNonCrossing_bot",
+        "ZigzagTriangulationMatchings.Sanity.sanity_isPolygonTriangulation_k3",
+        "ZigzagTriangulationMatchings.Sanity.sanity_matchingCount_zero_z4",
+        "ZigzagTriangulationMatchings.Sanity.sanity_zigzagGraph_adj_02"
+      ],
+      "negative": [
+        "ZigzagTriangulationMatchings.Sanity.sanity_matchingCount_z3_k2_ne_one",
+        "ZigzagTriangulationMatchings.Sanity.sanity_not_isBoundaryEdge_diag",
+        "ZigzagTriangulationMatchings.Sanity.sanity_not_isNonCrossing_top4",
+        "ZigzagTriangulationMatchings.Sanity.sanity_not_isPolygonTriangulation_c4",
+        "ZigzagTriangulationMatchings.Sanity.sanity_zigzagGraph_not_adj_03"
+      ]
+    }
+  }
+}

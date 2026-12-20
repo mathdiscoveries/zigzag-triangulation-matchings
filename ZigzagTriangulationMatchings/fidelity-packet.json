@@ -1,0 +1,74 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "ZigzagTriangulationMatchings.IsBoundaryEdge",
+      "type": "{n : ℕ} → Fin n → Fin n → Prop",
+      "value": "fun {n : ℕ} (u v : Fin n) => u ≠ v ∧ (↑u + 1 = ↑v ∨ ↑v + 1 = ↑u ∨ ↑u = 0 ∧ ↑v + 1 = n ∨ ↑v = 0 ∧ ↑u + 1 = n)",
+      "value_typed": "fun {n : ℕ} (u v : Fin n) =>\n  u ≠ v ∧\n    ((↑u : ℕ) + 1 = (↑v : ℕ) ∨\n      (↑v : ℕ) + 1 = (↑u : ℕ) ∨ (↑u : ℕ) = 0 ∧ (↑v : ℕ) + 1 = n ∨ (↑v : ℕ) = 0 ∧ (↑u : ℕ) + 1 = n)"
+    },
+    {
+      "kind": "def",
+      "name": "ZigzagTriangulationMatchings.IsNonCrossing",
+      "type": "{n : ℕ} → SimpleGraph (Fin n) → Prop",
+      "value": "fun {n : ℕ} (G : SimpleGraph (Fin n)) => ∀ (a b c d : Fin n), a < b → b < c → c < d → ¬(G.Adj a c ∧ G.Adj b d)"
+    },
+    {
+      "kind": "def",
+      "name": "ZigzagTriangulationMatchings.IsPolygonTriangulation",
+      "type": "{n : ℕ} → SimpleGraph (Fin n) → Prop",
+      "value": "fun {n : ℕ} (G : SimpleGraph (Fin n)) =>\n  3 ≤ n ∧\n    (∀ (u v : Fin n), ZigzagTriangulationMatchings.IsBoundaryEdge u v → G.Adj u v) ∧\n      ZigzagTriangulationMatchings.IsNonCrossing G ∧\n        ∀ (H : SimpleGraph (Fin n)), G ≤ H → ZigzagTriangulationMatchings.IsNonCrossing H → H = G"
+    },
+    {
+      "kind": "def",
+      "name": "ZigzagTriangulationMatchings.matchingCount",
+      "type": "{V : Type u_1} → [Fintype V] → [DecidableEq V] → SimpleGraph V → ℕ → ℕ",
+      "value": "fun {V : Type u_1} [Fintype V] [DecidableEq V] (G : SimpleGraph V) (k : ℕ) =>\n  {M ∈ Finset.powersetCard k G.edgeFinset | ∀ e₁ ∈ M, ∀ e₂ ∈ M, e₁ ≠ e₂ → ∀ (v : V), ¬(v ∈ e₁ ∧ v ∈ e₂)}.card"
+    },
+    {
+      "equations": [
+        {
+          "name": "ZigzagTriangulationMatchings.zigzagGraph.eq_1",
+          "statement": "∀ (n : ℕ), ZigzagTriangulationMatchings.zigzagGraph n = { Adj := fun (i j : Fin n) => (↑i : ℕ) + 1 = (↑j : ℕ) ∨ (↑j : ℕ) + 1 = (↑i : ℕ) ∨ (↑i : ℕ) + 2 = (↑j : ℕ) ∨ (↑j : ℕ) + 2 = (↑i : ℕ), symm := ⋯, loopless := ⋯ }"
+        }
+      ],
+      "kind": "def",
+      "name": "ZigzagTriangulationMatchings.zigzagGraph",
+      "type": "(n : ℕ) → SimpleGraph (Fin n)",
+      "value": "fun (n : ℕ) =>\n  { Adj := fun (i j : Fin n) => ↑i + 1 = ↑j ∨ ↑j + 1 = ↑i ∨ ↑i + 2 = ↑j ∨ ↑j + 2 = ↑i, symm := ⋯, loopless := ⋯ }",
+      "value_typed": "fun (n : ℕ) =>\n  {\n    Adj := fun (i j : Fin n) =>\n      (↑i : ℕ) + 1 = (↑j : ℕ) ∨ (↑j : ℕ) + 1 = (↑i : ℕ) ∨ (↑i : ℕ) + 2 = (↑j : ℕ) ∨ (↑j : ℕ) + 2 = (↑i : ℕ),\n    symm := ⋯, loopless := ⋯ }"
+    }
+  ],
+  "footguns": [],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "ZigzagTriangulationMatchings.zigzag_delete_internal_lt",
+      "statement": "∀ (s : ℕ) (d : Fin (s + 4)), 0 < ↑d → ↑d < s + 3 → ∀ (q : ℕ), 1 ≤ q → 2 * q ≤ s + 3 → ZigzagTriangulationMatchings.matchingCount (SimpleGraph.induce {v : Fin (s + 4) | v ≠ d} (ZigzagTriangulationMatchings.zigzagGraph (s + 4))) q < ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.zigzagGraph (s + 3)) q",
+      "statement_sha256": "82a270d93ee3c6c2adf42a25f0e9c7f8f087bd891dcbd56a7e2a25c53113f3b4",
+      "statement_typed": "∀ (s : ℕ) (d : Fin (s + 4)), 0 < (↑d : ℕ) → (↑d : ℕ) < s + 3 → ∀ (q : ℕ), 1 ≤ q → 2 * q ≤ s + 3 → ZigzagTriangulationMatchings.matchingCount (SimpleGraph.induce {v : Fin (s + 4) | v ≠ d} (ZigzagTriangulationMatchings.zigzagGraph (s + 4))) q < ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.zigzagGraph (s + 3)) q"
+    },
+    {
+      "name": "ZigzagTriangulationMatchings.zigzag_is_triangulation",
+      "statement": "∀ (n : ℕ), 3 ≤ n → ∃ (G : SimpleGraph (Fin n)), ZigzagTriangulationMatchings.IsPolygonTriangulation G ∧ Nonempty (G ≃g ZigzagTriangulationMatchings.zigzagGraph n)",
+      "statement_sha256": "6f2b6d6a4ed4a1d646cb481013b0fde91a9884a437f52814e59043d344d81018"
+    },
+    {
+      "name": "ZigzagTriangulationMatchings.zigzag_matchingCount_bound",
+      "statement": "∀ {n : ℕ} (G : SimpleGraph (Fin n)), ZigzagTriangulationMatchings.IsPolygonTriangulation G → ∀ (k : ℕ), ZigzagTriangulationMatchings.matchingCount G k ≤ ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.zigzagGraph n) k",
+      "statement_sha256": "8ee86f475d9baa4a257a6b4c5d420a6825efbb184759e42e92bd02f8eda734ae"
+    },
+    {
+      "name": "ZigzagTriangulationMatchings.zigzag_matchingCount_eq_iff",
+      "statement": "∀ {n : ℕ}, 6 ≤ n → ∀ (G : SimpleGraph (Fin n)), ZigzagTriangulationMatchings.IsPolygonTriangulation G → ∀ (k : ℕ), 2 ≤ k → 2 * k < n → (ZigzagTriangulationMatchings.matchingCount G k = ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.zigzagGraph n) k ↔ Nonempty (G ≃g ZigzagTriangulationMatchings.zigzagGraph n))",
+      "statement_sha256": "241327717d02fdc216f51e64040462923a17d1a0674feb8b1814ce8c17e49870"
+    },
+    {
+      "name": "ZigzagTriangulationMatchings.zigzag_matchingCount_recurrence",
+      "statement": "∀ (s k : ℕ),\n  ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.zigzagGraph (s + 4)) k =\n    match k with\n    | 0 => 1\n    | 1 => ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.zigzagGraph (s + 3)) 1 + ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.zigzagGraph (s + 2)) 0 + ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.zigzagGraph (s + 1)) 0\n    | k.succ.succ => ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.zigzagGraph (s + 3)) (k + 2) + ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.zigzagGraph (s + 2)) (k + 1) + ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.zigzagGraph (s + 1)) (k + 1) + ZigzagTriangulationMatchings.matchingCount (ZigzagTriangulationMatchings.zigzagGraph s) k",
+      "statement_sha256": "daf977a7f2dd171c74246f8913b7de4f597926eb5fb2f380a1f7be41ac3a7a0f"
+    }
+  ]
+}

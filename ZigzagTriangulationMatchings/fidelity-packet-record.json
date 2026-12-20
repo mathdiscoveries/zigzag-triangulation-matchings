@@ -1,0 +1,33 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "ce952b567367e0f16463a01a61bf4482a740a67132c1f21e6299fc99145fb9ac",
+    "lake-manifest.json": "efea728cfc1983cc672e4cf757304635c10d13966e3e7c8d4ea3318df1f13c9b",
+    "lakefile.toml": "08df9a155afe853350ae2be25d452b63604689cd3938b483f887b2435cb76e2a",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "6b6e6835e7460401a7792427ad7c71e43f7637adcc94aa5e60d1e8ce61054876",
+  "rec": {
+    "footguns": [],
+    "nonvacuity": {
+      "ZigzagTriangulationMatchings.zigzag_delete_internal_lt": "∃ (s : ℕ) (d : Fin (s + 4)) (_ : 0 < ↑d) (_ : ↑d < s + 3) (q : ℕ) (_ : 1 ≤ q) (_ : 2 * q ≤ s + 3), True",
+      "ZigzagTriangulationMatchings.zigzag_is_triangulation": "∃ (n : ℕ) (_ : 3 ≤ n), True",
+      "ZigzagTriangulationMatchings.zigzag_matchingCount_bound": "∃ (n : ℕ) (G : SimpleGraph (Fin n)) (_ : ZigzagTriangulationMatchings.IsPolygonTriangulation G) (k : ℕ), True",
+      "ZigzagTriangulationMatchings.zigzag_matchingCount_eq_iff": "∃ (n : ℕ) (_ : 6 ≤ n) (G : SimpleGraph (Fin n)) (_ : ZigzagTriangulationMatchings.IsPolygonTriangulation G) (k : ℕ) (_ : 2 ≤ k) (_ : 2 * k < n), True",
+      "ZigzagTriangulationMatchings.zigzag_matchingCount_recurrence": "∃ (s : ℕ) (k : ℕ), True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "ZigzagTriangulationMatchings.zigzag_delete_internal_lt": "82a270d93ee3c6c2adf42a25f0e9c7f8f087bd891dcbd56a7e2a25c53113f3b4",
+      "ZigzagTriangulationMatchings.zigzag_is_triangulation": "6f2b6d6a4ed4a1d646cb481013b0fde91a9884a437f52814e59043d344d81018",
+      "ZigzagTriangulationMatchings.zigzag_matchingCount_bound": "8ee86f475d9baa4a257a6b4c5d420a6825efbb184759e42e92bd02f8eda734ae",
+      "ZigzagTriangulationMatchings.zigzag_matchingCount_eq_iff": "241327717d02fdc216f51e64040462923a17d1a0674feb8b1814ce8c17e49870",
+      "ZigzagTriangulationMatchings.zigzag_matchingCount_recurrence": "daf977a7f2dd171c74246f8913b7de4f597926eb5fb2f380a1f7be41ac3a7a0f"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "ZigzagTriangulationMatchings"
+}

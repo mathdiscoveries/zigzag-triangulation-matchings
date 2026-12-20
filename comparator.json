@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "ZigzagTriangulationMatchings.zigzag_is_triangulation",
+    "ZigzagTriangulationMatchings.zigzag_matchingCount_bound",
+    "ZigzagTriangulationMatchings.zigzag_matchingCount_eq_iff",
+    "ZigzagTriangulationMatchings.zigzag_matchingCount_recurrence",
+    "ZigzagTriangulationMatchings.zigzag_delete_internal_lt"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

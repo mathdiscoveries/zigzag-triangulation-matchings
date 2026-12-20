@@ -1,0 +1,70 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, `dossier_code_sha256` equals the normalized Lean code SHA-256 of the shipped file under the rule above, and matches `receipt.json` `per_file_code_signatures[path].code_sha256` for audited proof-library files listed in that map (specification files such as `Challenge.lean` are not listed in `per_file_code_signatures` and are verified directly by normalizing the shipped file). In verification receipts and fidelity manifests, `sources_sha256` hashes the shipped `.lean` source files, whereas `source_doc_sha256` (when present) hashes the shipped `source_doc` file itself.",
+  "files": [
+    {
+      "path": "CITATION.cff",
+      "source_sha256": "ccc872ef91f79fe7c32b40925c3533c77d0c0dcbe27de221d4da6349c0863261",
+      "source_lines": 11,
+      "reader_sha256": "305db752702240052d13ac8659191f5d4cd58f20ef177bacbdb5ddc80c2dbef5",
+      "reader_lines": 10,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "b5ed6ce99e9e16de999b82cda8ee9592daa1ec0c0b350e6b6d1200124755b2ed",
+      "source_lines": 32,
+      "reader_sha256": "fcf88f28654dd59e0fc663ba055afb1b2b79aa2fe286ea509bbdf3f9930b62ac",
+      "reader_lines": 34,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "ZigzagTriangulationMatchings/fidelity-packet-record.json",
+      "source_sha256": "06a6f2847ac3e15f8bc2b4abc2df470f260052b721aad90aff3e7121f81f517a",
+      "source_lines": 38,
+      "reader_sha256": "cfd40afcc78cf0d3103bbedb422393193f3997245edbb8128e531142fb0fc95d",
+      "reader_lines": 33,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "ZigzagTriangulationMatchings/fidelity.json",
+      "source_sha256": "7d16b092bbe395c5822989b0129b284324275fb708aadd5f5c91011e8a1cd2a1",
+      "source_lines": 119,
+      "reader_sha256": "1403e8b9953a144635561761f9b478c8da515485f213ce16de60ca65ce08e810",
+      "reader_lines": 78,
+      "summary": "standalone reader metadata export; reader prose normalized"
+    },
+    {
+      "path": "ZigzagTriangulationMatchings/receipt.json",
+      "source_sha256": "c9f5cf624a5040fef18ecdd84673035eaac87617a721a173d6324c9b4efe9003",
+      "source_lines": 1057,
+      "reader_sha256": "b811e896f56e8957d4f7734c4954b2d7437e0bbd05b3063ec16d26182a5edad6",
+      "reader_lines": 936,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "c9249926781ae1b22989c52b8e11fd24253b07312875d366a8336d14deec5031",
+      "source_lines": 111,
+      "reader_sha256": "848632b338508d618bf77d5f9261dc29ea107d3d5cbe6dc322c9824d512cac6f",
+      "reader_lines": 109,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "seat-receipts/blind-audit-zigzag-e3883f-20261219T103241Z.json",
+      "source_sha256": "62808d9d9e3e7c4c12e2210b04f58f1913bcbbe90aa430a4d8a202e56d5043a8",
+      "source_lines": 36,
+      "reader_sha256": "2301428c7124de14e61aa083015a81de3c061ac5fa9248d2192253c575b0fedb",
+      "reader_lines": 32,
+      "summary": "standalone reader metadata export; reader prose normalized; relative paths normalized"
+    },
+    {
+      "path": "seat-receipts/zigzag-phase2-r1-20261219T102101Z.json",
+      "source_sha256": "4dd03c7af8615d5af9fe994248c2d6358ac96a1cd9ccbfd33e3c9b83c50e6eff",
+      "source_lines": 36,
+      "reader_sha256": "a7d42ff6fa88f5cab7e6df4fce65e0a34cc507eeedfe817fd532b87dcef746f6",
+      "reader_lines": 32,
+      "summary": "standalone reader metadata export; reader prose normalized; relative paths normalized"
+    }
+  ]
+}

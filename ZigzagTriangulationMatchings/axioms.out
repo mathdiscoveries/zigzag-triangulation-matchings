@@ -1,0 +1,62 @@
+'ZigzagTriangulationMatchings.zigzag_is_triangulation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZigzagTriangulationMatchings.zigzag_matchingCount_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZigzagTriangulationMatchings.zigzag_matchingCount_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZigzagTriangulationMatchings.zigzag_matchingCount_recurrence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ZigzagTriangulationMatchings.zigzag_delete_internal_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZigzagTriangulationMatchings.matchingCount_eq_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZigzagTriangulationMatchings.mem_matchingSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZigzagTriangulationMatchings.matchingCount_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZigzagTriangulationMatchings.matchingCount_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZigzagTriangulationMatchings.matchingCount_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZigzagTriangulationMatchings.matchingCount_lt_of_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZigzagTriangulationMatchings.matchingCount_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZigzagTriangulationMatchings.matchingCount_induce_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZigzagTriangulationMatchings.matchingCount_split_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZigzagTriangulationMatchings.matchingCount_split_deg1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZigzagTriangulationMatchings.matchingCount_cut_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZigzagTriangulationMatchings.zigzagTriang_boundary' depends on axioms: [propext, Quot.sound]
+'ZigzagTriangulationMatchings.zigzagTriang_nonCrossing' depends on axioms: [propext, Quot.sound]
+'ZigzagTriangulationMatchings.zigzagTriang_maximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZigzagTriangulationMatchings.zigzagTriang_isPolygonTriangulation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ZigzagTriangulationMatchings.zigzag_is_triangulation_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZigzagTriangulationMatchings.zigzag_matchingCount_recurrence_aux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ZigzagTriangulationMatchings.matchingCount_le_card_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZigzagTriangulationMatchings.zigM_eq_matchingCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZigzagTriangulationMatchings.zigM_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZigzagTriangulationMatchings.zigD_nonneg_and_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZigzagTriangulationMatchings.two_convC_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZigzagTriangulationMatchings.two_convC_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZigzagTriangulationMatchings.zigzag_exists_matching_with_step2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ZigzagTriangulationMatchings.zigzag_delete_internal_lt_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZigzagTriangulationMatchings.zigzagGraph_end_of_deg_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZigzagTriangulationMatchings.isNonCrossing_comap_strictMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZigzagTriangulationMatchings.isPolygonTriangulation_comap_finRot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ZigzagTriangulationMatchings.isPolygonTriangulation_comap_finRev' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ZigzagTriangulationMatchings.nonCrossing_exists_triangulation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ZigzagTriangulationMatchings.matchingCount_induce_le_zigM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZigzagTriangulationMatchings.triangulation_adj_or_crosses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZigzagTriangulationMatchings.triangulation_chord_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZigzagTriangulationMatchings.triangulation_exists_interior_ear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ZigzagTriangulationMatchings.triangulation_exists_rot_ear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZigzagTriangulationMatchings.triangulation_iso_zigzag_of_le_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ZigzagTriangulationMatchings.triangulation_delete_non_ear_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

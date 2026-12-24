@@ -126,22 +126,6 @@
       "reader_sha256": "c6bc09ad92eee982a363aabef15975b2b276f731d1837bf8e8a7bbba72dbeb9c",
       "reader_lines": 109,
       "summary": "standalone reader metadata export"
-    },
-    {
-      "path": "seat-receipts/blind-audit-zigzag-e3883f-20261219T103241Z.json",
-      "source_sha256": "62808d9d9e3e7c4c12e2210b04f58f1913bcbbe90aa430a4d8a202e56d5043a8",
-      "source_lines": 36,
-      "reader_sha256": "2301428c7124de14e61aa083015a81de3c061ac5fa9248d2192253c575b0fedb",
-      "reader_lines": 32,
-      "summary": "standalone reader metadata export; reader prose normalized; relative paths normalized"
-    },
-    {
-      "path": "seat-receipts/zigzag-phase2-r1-20261219T102101Z.json",
-      "source_sha256": "4dd03c7af8615d5af9fe994248c2d6358ac96a1cd9ccbfd33e3c9b83c50e6eff",
-      "source_lines": 36,
-      "reader_sha256": "a7d42ff6fa88f5cab7e6df4fce65e0a34cc507eeedfe817fd532b87dcef746f6",
-      "reader_lines": 32,
-      "summary": "standalone reader metadata export; reader prose normalized; relative paths normalized"
     }
   ]
 }

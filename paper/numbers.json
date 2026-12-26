@@ -1,0 +1,1549 @@
+{
+  "checks": [
+    {
+      "detail": "[1] vs [1]",
+      "name": "zig_brute_1",
+      "ok": true
+    },
+    {
+      "detail": "[1, 1] vs [1, 1]",
+      "name": "zig_brute_2",
+      "ok": true
+    },
+    {
+      "detail": "[1, 3] vs [1, 3]",
+      "name": "zig_brute_3",
+      "ok": true
+    },
+    {
+      "detail": "[1, 5, 2] vs [1, 5, 2]",
+      "name": "zig_brute_4",
+      "ok": true
+    },
+    {
+      "detail": "[1, 7, 7] vs [1, 7, 7]",
+      "name": "zig_brute_5",
+      "ok": true
+    },
+    {
+      "detail": "[1, 9, 16, 3] vs [1, 9, 16, 3]",
+      "name": "zig_brute_6",
+      "ok": true
+    },
+    {
+      "detail": "[1, 11, 29, 15] vs [1, 11, 29, 15]",
+      "name": "zig_brute_7",
+      "ok": true
+    },
+    {
+      "detail": "[1, 13, 46, 43, 5] vs [1, 13, 46, 43, 5]",
+      "name": "zig_brute_8",
+      "ok": true
+    },
+    {
+      "detail": "[1, 15, 67, 95, 30] vs [1, 15, 67, 95, 30]",
+      "name": "zig_brute_9",
+      "ok": true
+    },
+    {
+      "detail": "[1, 17, 92, 179, 104, 8] vs [1, 17, 92, 179, 104, 8]",
+      "name": "zig_brute_10",
+      "ok": true
+    },
+    {
+      "detail": "5 triangulations",
+      "name": "catalan_5",
+      "ok": true
+    },
+    {
+      "detail": "0 violations",
+      "name": "bound_5",
+      "ok": true
+    },
+    {
+      "detail": "0 violations",
+      "name": "unique_5",
+      "ok": true
+    },
+    {
+      "detail": "5 zigzags",
+      "name": "nzig_is_n_5",
+      "ok": true
+    },
+    {
+      "detail": "14 triangulations",
+      "name": "catalan_6",
+      "ok": true
+    },
+    {
+      "detail": "0 violations",
+      "name": "bound_6",
+      "ok": true
+    },
+    {
+      "detail": "0 violations",
+      "name": "unique_6",
+      "ok": true
+    },
+    {
+      "detail": "6 zigzags",
+      "name": "nzig_is_n_6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "tie_exceeds_zigzag_6",
+      "ok": true
+    },
+    {
+      "detail": "42 triangulations",
+      "name": "catalan_7",
+      "ok": true
+    },
+    {
+      "detail": "0 violations",
+      "name": "bound_7",
+      "ok": true
+    },
+    {
+      "detail": "0 violations",
+      "name": "unique_7",
+      "ok": true
+    },
+    {
+      "detail": "7 zigzags",
+      "name": "nzig_is_n_7",
+      "ok": true
+    },
+    {
+      "detail": "132 triangulations",
+      "name": "catalan_8",
+      "ok": true
+    },
+    {
+      "detail": "0 violations",
+      "name": "bound_8",
+      "ok": true
+    },
+    {
+      "detail": "0 violations",
+      "name": "unique_8",
+      "ok": true
+    },
+    {
+      "detail": "8 zigzags",
+      "name": "nzig_is_n_8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "tie_exceeds_zigzag_8",
+      "ok": true
+    },
+    {
+      "detail": "429 triangulations",
+      "name": "catalan_9",
+      "ok": true
+    },
+    {
+      "detail": "0 violations",
+      "name": "bound_9",
+      "ok": true
+    },
+    {
+      "detail": "0 violations",
+      "name": "unique_9",
+      "ok": true
+    },
+    {
+      "detail": "9 zigzags",
+      "name": "nzig_is_n_9",
+      "ok": true
+    },
+    {
+      "detail": "1430 triangulations",
+      "name": "catalan_10",
+      "ok": true
+    },
+    {
+      "detail": "0 violations",
+      "name": "bound_10",
+      "ok": true
+    },
+    {
+      "detail": "0 violations",
+      "name": "unique_10",
+      "ok": true
+    },
+    {
+      "detail": "10 zigzags",
+      "name": "nzig_is_n_10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "tie_exceeds_zigzag_10",
+      "ok": true
+    },
+    {
+      "detail": "[0, 1]",
+      "name": "D_2_2",
+      "ok": true
+    },
+    {
+      "detail": "[0, 1, 1]",
+      "name": "D_2_3",
+      "ok": true
+    },
+    {
+      "detail": "[0, 1, 2]",
+      "name": "D_2_4",
+      "ok": true
+    },
+    {
+      "detail": "[0, 1, 4, 1]",
+      "name": "D_2_5",
+      "ok": true
+    },
+    {
+      "detail": "[0, 1, 6, 5]",
+      "name": "D_2_6",
+      "ok": true
+    },
+    {
+      "detail": "[0, 1, 8, 12, 2]",
+      "name": "D_2_7",
+      "ok": true
+    },
+    {
+      "detail": "[0, 1, 10, 23, 10]",
+      "name": "D_2_8",
+      "ok": true
+    },
+    {
+      "detail": "[0, 1, 12, 38, 31, 3]",
+      "name": "D_2_9",
+      "ok": true
+    },
+    {
+      "detail": "[0, 1, 14, 57, 72, 20]",
+      "name": "D_2_10",
+      "ok": true
+    },
+    {
+      "detail": "[0, 1, 2]",
+      "name": "D_3_3",
+      "ok": true
+    },
+    {
+      "detail": "[0, 1, 2, 1]",
+      "name": "D_3_4",
+      "ok": true
+    },
+    {
+      "detail": "[0, 1, 4, 3]",
+      "name": "D_3_5",
+      "ok": true
+    },
+    {
+      "detail": "[0, 1, 6, 8, 2]",
+      "name": "D_3_6",
+      "ok": true
+    },
+    {
+      "detail": "[0, 1, 8, 15, 8]",
+      "name": "D_3_7",
+      "ok": true
+    },
+    {
+      "detail": "[0, 1, 10, 26, 21, 3]",
+      "name": "D_3_8",
+      "ok": true
+    },
+    {
+      "detail": "[0, 1, 12, 41, 48, 16]",
+      "name": "D_3_9",
+      "ok": true
+    },
+    {
+      "detail": "[0, 1, 14, 60, 95, 53, 5]",
+      "name": "D_3_10",
+      "ok": true
+    },
+    {
+      "detail": "[0, 1, 2, 1]",
+      "name": "D_4_4",
+      "ok": true
+    },
+    {
+      "detail": "[0, 1, 4, 4]",
+      "name": "D_4_5",
+      "ok": true
+    },
+    {
+      "detail": "[0, 1, 6, 9, 4]",
+      "name": "D_4_6",
+      "ok": true
+    },
+    {
+      "detail": "[0, 1, 8, 16, 11, 1]",
+      "name": "D_4_7",
+      "ok": true
+    },
+    {
+      "detail": "[0, 1, 10, 27, 26, 6]",
+      "name": "D_4_8",
+      "ok": true
+    },
+    {
+      "detail": "[0, 1, 12, 42, 55, 25, 1]",
+      "name": "D_4_9",
+      "ok": true
+    },
+    {
+      "detail": "[0, 1, 14, 61, 104, 71, 12]",
+      "name": "D_4_10",
+      "ok": true
+    },
+    {
+      "detail": "[0, 1, 6, 11, 2]",
+      "name": "D_5_5",
+      "ok": true
+    },
+    {
+      "detail": "[0, 1, 8, 20, 13, 1]",
+      "name": "D_5_6",
+      "ok": true
+    },
+    {
+      "detail": "[0, 1, 10, 31, 32, 6]",
+      "name": "D_5_7",
+      "ok": true
+    },
+    {
+      "detail": "[0, 1, 12, 46, 67, 25, 1]",
+      "name": "D_5_8",
+      "ok": true
+    },
+    {
+      "detail": "[0, 1, 14, 65, 124, 81, 10]",
+      "name": "D_5_9",
+      "ok": true
+    },
+    {
+      "detail": "[0, 1, 16, 88, 209, 200, 54, 2]",
+      "name": "D_5_10",
+      "ok": true
+    },
+    {
+      "detail": "[0, 1, 10, 33, 36, 12]",
+      "name": "D_6_6",
+      "ok": true
+    },
+    {
+      "detail": "[0, 1, 12, 48, 71, 37, 3]",
+      "name": "D_6_7",
+      "ok": true
+    },
+    {
+      "detail": "[0, 1, 14, 67, 130, 95, 20]",
+      "name": "D_6_8",
+      "ok": true
+    },
+    {
+      "detail": "[0, 1, 16, 90, 219, 222, 82, 4]",
+      "name": "D_6_9",
+      "ok": true
+    },
+    {
+      "detail": "[0, 1, 18, 117, 344, 456, 250, 39]",
+      "name": "D_6_10",
+      "ok": true
+    },
+    {
+      "detail": "[0, 1, 14, 67, 126, 95, 18]",
+      "name": "D_7_7",
+      "ok": true
+    },
+    {
+      "detail": "[0, 1, 16, 90, 213, 214, 72, 4]",
+      "name": "D_7_8",
+      "ok": true
+    },
+    {
+      "detail": "[0, 1, 18, 117, 338, 442, 236, 31]",
+      "name": "D_7_9",
+      "ok": true
+    },
+    {
+      "detail": "[0, 1, 20, 148, 507, 829, 616, 158, 7]",
+      "name": "D_7_10",
+      "ok": true
+    },
+    {
+      "detail": "[0, 1, 18, 117, 336, 438, 218, 31]",
+      "name": "D_8_8",
+      "ok": true
+    },
+    {
+      "detail": "[0, 1, 20, 148, 505, 827, 594, 148, 5]",
+      "name": "D_8_9",
+      "ok": true
+    },
+    {
+      "detail": "[0, 1, 22, 183, 726, 1443, 1376, 533, 60]",
+      "name": "D_8_10",
+      "ok": true
+    },
+    {
+      "detail": "[0, 1, 22, 183, 726, 1449, 1382, 547, 50]",
+      "name": "D_9_9",
+      "ok": true
+    },
+    {
+      "detail": "[0, 1, 24, 222, 1007, 2382, 2870, 1599, 311, 9]",
+      "name": "D_9_10",
+      "ok": true
+    },
+    {
+      "detail": "[0, 1, 26, 265, 1356, 3732, 5486, 4047, 1252, 115]",
+      "name": "D_10_10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "D_all",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_4_1_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_4_2_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_5_1_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_5_1_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_5_2_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_5_2_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_5_3_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_5_3_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_6_1_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_6_1_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_6_2_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_6_2_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_6_3_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_6_3_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_6_4_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_6_4_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_7_1_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_7_1_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_7_1_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_7_2_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_7_2_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_7_2_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_7_3_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_7_3_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_7_3_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_7_4_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_7_4_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_7_4_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_7_5_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_7_5_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_7_5_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_8_1_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_8_1_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_8_1_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_8_2_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_8_2_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_8_2_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_8_3_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_8_3_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_8_3_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_8_4_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_8_4_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_8_4_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_8_5_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_8_5_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_8_5_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_8_6_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_8_6_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_8_6_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_9_1_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_9_1_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_9_1_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_9_1_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_9_2_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_9_2_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_9_2_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_9_2_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_9_3_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_9_3_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_9_3_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_9_3_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_9_4_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_9_4_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_9_4_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_9_4_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_9_5_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_9_5_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_9_5_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_9_5_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_9_6_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_9_6_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_9_6_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_9_6_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_9_7_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_9_7_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_9_7_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_9_7_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_10_1_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_10_1_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_10_1_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_10_1_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_10_2_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_10_2_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_10_2_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_10_2_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_10_3_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_10_3_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_10_3_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_10_3_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_10_4_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_10_4_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_10_4_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_10_4_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_10_5_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_10_5_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_10_5_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_10_5_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_10_6_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_10_6_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_10_6_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_10_6_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_10_7_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_10_7_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_10_7_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_10_7_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_10_8_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_10_8_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_10_8_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_10_8_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_11_1_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_11_1_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_11_1_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_11_1_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_11_1_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_11_2_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_11_2_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_11_2_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_11_2_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_11_2_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_11_3_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_11_3_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_11_3_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_11_3_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_11_3_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_11_4_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_11_4_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_11_4_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_11_4_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_11_4_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_11_5_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_11_5_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_11_5_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_11_5_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_11_5_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_11_6_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_11_6_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_11_6_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_11_6_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_11_6_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_11_7_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_11_7_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_11_7_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_11_7_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_11_7_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_11_8_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_11_8_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_11_8_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_11_8_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_11_8_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_11_9_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_11_9_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_11_9_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_11_9_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "delete_11_9_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "box_zigzag_8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "box_fan_8",
+      "ok": true
+    }
+  ],
+  "input_params": [
+    {
+      "key": "d_max",
+      "note": "input_param: largest i, j for D table",
+      "raw": "10"
+    },
+    {
+      "key": "nmax",
+      "note": "input_param: largest polygon order enumerated",
+      "raw": "10"
+    },
+    {
+      "key": "zig_recurrence_orders",
+      "note": "input_param: orders checked for recurrence",
+      "raw": "10"
+    }
+  ],
+  "schema": "paper-numbers-v1",
+  "tables": {
+    "dtable_header": "$i$ & $j$ & coefficients of $x, x^2, \\ldots$ \\\\",
+    "dtable_rows": "2 & 2 & 1 \\\\\n2 & 3 & 1, 1 \\\\\n2 & 4 & 1, 2 \\\\\n2 & 5 & 1, 4, 1 \\\\\n3 & 3 & 1, 2 \\\\\n3 & 4 & 1, 2, 1 \\\\\n3 & 5 & 1, 4, 3 \\\\\n4 & 4 & 1, 2, 1 \\\\\n4 & 5 & 1, 4, 4 \\\\\n5 & 5 & 1, 6, 11, 2 \\\\",
+    "mtable_header": "$s$ & $m_0$ & $m_1$ & $m_2$ & $m_3$ & $m_4$ & $m_5$ \\\\",
+    "mtable_rows": "4 & 1 & 5 & 2 & 0 & 0 & 0 \\\\\n5 & 1 & 7 & 7 & 0 & 0 & 0 \\\\\n6 & 1 & 9 & 16 & 3 & 0 & 0 \\\\\n7 & 1 & 11 & 29 & 15 & 0 & 0 \\\\\n8 & 1 & 13 & 46 & 43 & 5 & 0 \\\\\n9 & 1 & 15 & 67 & 95 & 30 & 0 \\\\\n10 & 1 & 17 & 92 & 179 & 104 & 8 \\\\"
+  },
+  "values": {
+    "d_cases": {
+      "auxiliary": false,
+      "key": "d_cases",
+      "note": "pairs (i, j) with D(i, j) verified",
+      "ratio": null,
+      "raw": "45",
+      "tex": "45",
+      "word": "forty-five"
+    },
+    "d_max": {
+      "auxiliary": false,
+      "key": "d_max",
+      "note": "input_param: largest i, j for D table",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "delete_cases": {
+      "auxiliary": false,
+      "key": "delete_cases",
+      "note": "(s, d, q) internal-deletion checks",
+      "ratio": null,
+      "raw": "154",
+      "tex": "154",
+      "word": "one hundred fifty-four"
+    },
+    "f8_1": {
+      "auxiliary": false,
+      "key": "f8_1",
+      "note": "m_1(fan on 8 vertices)",
+      "ratio": null,
+      "raw": "13",
+      "tex": "13",
+      "word": "thirteen"
+    },
+    "f8_2": {
+      "auxiliary": false,
+      "key": "f8_2",
+      "note": "m_2(fan on 8 vertices)",
+      "ratio": null,
+      "raw": "40",
+      "tex": "40",
+      "word": "forty"
+    },
+    "f8_3": {
+      "auxiliary": false,
+      "key": "f8_3",
+      "note": "m_3(fan on 8 vertices)",
+      "ratio": null,
+      "raw": "34",
+      "tex": "34",
+      "word": "thirty-four"
+    },
+    "f8_4": {
+      "auxiliary": false,
+      "key": "f8_4",
+      "note": "m_4(fan on 8 vertices)",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "l_max": {
+      "auxiliary": false,
+      "key": "l_max",
+      "note": "largest ell = i + j - 1 checked in D table",
+      "ratio": null,
+      "raw": "19",
+      "tex": "19",
+      "word": "nineteen"
+    },
+    "nmax": {
+      "auxiliary": false,
+      "key": "nmax",
+      "note": "input_param: largest polygon order enumerated",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "ntie_10": {
+      "auxiliary": false,
+      "key": "ntie_10",
+      "note": "triangulations attaining m_5(Z_10)",
+      "ratio": null,
+      "raw": "80",
+      "tex": "80",
+      "word": "eighty"
+    },
+    "ntie_6": {
+      "auxiliary": false,
+      "key": "ntie_6",
+      "note": "triangulations attaining m_3(Z_6)",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "ntie_8": {
+      "auxiliary": false,
+      "key": "ntie_8",
+      "note": "triangulations attaining m_4(Z_8)",
+      "ratio": null,
+      "raw": "32",
+      "tex": "32",
+      "word": "thirty-two"
+    },
+    "ntri_10": {
+      "auxiliary": false,
+      "key": "ntri_10",
+      "note": "triangulations of the 10-gon",
+      "ratio": null,
+      "raw": "1430",
+      "tex": "1430",
+      "word": "one thousand four hundred thirty"
+    },
+    "ntri_5": {
+      "auxiliary": false,
+      "key": "ntri_5",
+      "note": "triangulations of the 5-gon",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "ntri_6": {
+      "auxiliary": false,
+      "key": "ntri_6",
+      "note": "triangulations of the 6-gon",
+      "ratio": null,
+      "raw": "14",
+      "tex": "14",
+      "word": "fourteen"
+    },
+    "ntri_7": {
+      "auxiliary": false,
+      "key": "ntri_7",
+      "note": "triangulations of the 7-gon",
+      "ratio": null,
+      "raw": "42",
+      "tex": "42",
+      "word": "forty-two"
+    },
+    "ntri_8": {
+      "auxiliary": false,
+      "key": "ntri_8",
+      "note": "triangulations of the 8-gon",
+      "ratio": null,
+      "raw": "132",
+      "tex": "132",
+      "word": "one hundred thirty-two"
+    },
+    "ntri_9": {
+      "auxiliary": false,
+      "key": "ntri_9",
+      "note": "triangulations of the 9-gon",
+      "ratio": null,
+      "raw": "429",
+      "tex": "429",
+      "word": "four hundred twenty-nine"
+    },
+    "nzig_10": {
+      "auxiliary": false,
+      "key": "nzig_10",
+      "note": "labelled triangulations isomorphic to Z_10",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "nzig_5": {
+      "auxiliary": false,
+      "key": "nzig_5",
+      "note": "labelled triangulations isomorphic to Z_5",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "nzig_6": {
+      "auxiliary": false,
+      "key": "nzig_6",
+      "note": "labelled triangulations isomorphic to Z_6",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "nzig_7": {
+      "auxiliary": false,
+      "key": "nzig_7",
+      "note": "labelled triangulations isomorphic to Z_7",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "nzig_8": {
+      "auxiliary": false,
+      "key": "nzig_8",
+      "note": "labelled triangulations isomorphic to Z_8",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "nzig_9": {
+      "auxiliary": false,
+      "key": "nzig_9",
+      "note": "labelled triangulations isomorphic to Z_9",
+      "ratio": null,
+      "raw": "9",
+      "tex": "9",
+      "word": "nine"
+    },
+    "s_max": {
+      "auxiliary": false,
+      "key": "s_max",
+      "note": "largest order s checked for internal deletion",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "strict_pairs": {
+      "auxiliary": false,
+      "key": "strict_pairs",
+      "note": "uniqueness-range checks with strict inequality",
+      "ratio": null,
+      "raw": "5846",
+      "tex": "5846",
+      "word": "five thousand eight hundred forty-six"
+    },
+    "total_pairs": {
+      "auxiliary": false,
+      "key": "total_pairs",
+      "note": "(triangulation, k) bound checks",
+      "ratio": null,
+      "raw": "11624",
+      "tex": "11{,}624",
+      "word": "eleven thousand six hundred twenty-four"
+    },
+    "total_tri": {
+      "auxiliary": false,
+      "key": "total_tri",
+      "note": "triangulations enumerated",
+      "ratio": null,
+      "raw": "2052",
+      "tex": "2052",
+      "word": "two thousand fifty-two"
+    },
+    "unique_pairs": {
+      "auxiliary": false,
+      "key": "unique_pairs",
+      "note": "(triangulation, k) checks in the uniqueness range",
+      "ratio": null,
+      "raw": "5939",
+      "tex": "5939",
+      "word": "five thousand nine hundred thirty-nine"
+    },
+    "z8_0": {
+      "auxiliary": false,
+      "key": "z8_0",
+      "note": "m_0(Z_8)",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "z8_1": {
+      "auxiliary": false,
+      "key": "z8_1",
+      "note": "m_1(Z_8)",
+      "ratio": null,
+      "raw": "13",
+      "tex": "13",
+      "word": "thirteen"
+    },
+    "z8_2": {
+      "auxiliary": false,
+      "key": "z8_2",
+      "note": "m_2(Z_8)",
+      "ratio": null,
+      "raw": "46",
+      "tex": "46",
+      "word": "forty-six"
+    },
+    "z8_3": {
+      "auxiliary": false,
+      "key": "z8_3",
+      "note": "m_3(Z_8)",
+      "ratio": null,
+      "raw": "43",
+      "tex": "43",
+      "word": "forty-three"
+    },
+    "z8_4": {
+      "auxiliary": false,
+      "key": "z8_4",
+      "note": "m_4(Z_8)",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "z8_5": {
+      "auxiliary": false,
+      "key": "z8_5",
+      "note": "m_5(Z_8)",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": "zero"
+    },
+    "zig_recurrence_orders": {
+      "auxiliary": false,
+      "key": "zig_recurrence_orders",
+      "note": "input_param: orders checked for recurrence",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    }
+  }
+}
